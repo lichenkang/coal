@@ -1,0 +1,2 @@
+n_test_rows,b01,b10,chi2,p_value,note
+800,31,36,0.23880597014925373,0.625069839129129,"McNemar tests paired correctness (accuracy), not macro-F1."

@@ -1,0 +1,532 @@
+row_id,true_class,model_prediction,evaluators_wrong,n_evaluators_wrong
+12,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Lvliang; Caofeidian,8
+15,Mountain,Mountain,Wuhai; Linfen One; Jiexiu,3
+16,Mountain,Mountain,Xiaoyi; Wuhai; Gujiao; Jiexiu,4
+29,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Linfen Two; Caofeidian,8
+30,Smooth descending,Smooth descending,Rizhao; Xiaoyi; Wuhai; Jining; Lvliang; Linfen Two,6
+47,Waveform,Waveform,Gujiao; Jiexiu; Lvliang; Caofeidian,4
+48,Zigzag,Zigzag,Rizhao; Xiaoyi; Wuhai; Jining; Linfen One; Lvliang; Linfen Two; Caofeidian,8
+63,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining; Caofeidian,5
+64,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Caofeidian,4
+83,Micro-wave,Micro-wave,Jining; Linfen One; Caofeidian,3
+84,Waveform,Waveform,Jiexiu; Lvliang; Caofeidian,3
+87,Smooth sloping,Smooth sloping,Linfen One; Jiexiu; Lvliang,3
+88,Smooth sloping,Smooth sloping,Linfen One; Jiexiu; Lvliang,3
+97,Smooth sloping,Smooth sloping,Linfen One; Jiexiu,2
+98,Smooth sloping,Smooth sloping,Linfen One; Jiexiu,2
+110,Mountain,Mountain,Linfen Two,1
+124,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining; Lvliang,5
+151,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Gujiao; Lvliang; Caofeidian,6
+167,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4
+168,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4
+183,Mountain,Mountain,Gujiao; Jiexiu,2
+184,Mountain,Mountain,Gujiao,1
+203,Waveform,Waveform,Gujiao; Jiexiu; Linfen Two; Caofeidian,4
+204,Zigzag,Zigzag,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Lvliang; Caofeidian,8
+219,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5
+220,Waveform,Waveform,Wuhai; Gujiao; Jiexiu; Linfen Two,4
+248,Zigzag,Zigzag,Gujiao,1
+263,Zigzag,Zigzag,Jining,1
+264,Zigzag,Zigzag,Jining,1
+273,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Linfen Two,5
+293,Mountain,Mountain,Jiexiu; Linfen Two,2
+294,Mountain,Mountain,Jiexiu; Linfen Two,2
+299,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Jining; Caofeidian,4
+300,Smooth descending,Smooth descending,Rizhao; Jining; Linfen Two,3
+315,Zigzag,Zigzag,Caofeidian,1
+316,Zigzag,Zigzag,Caofeidian,1
+367,Zigzag,Zigzag,Jining; Caofeidian,2
+368,Zigzag,Zigzag,Jining; Caofeidian,2
+372,Zigzag,Zigzag,Gujiao,1
+401,Zigzag,Zigzag,Linfen One,1
+402,Zigzag,Zigzag,Linfen One,1
+403,Zigzag,Zigzag,Jining,1
+404,Mountain,Mountain,Rizhao; Wuhai; Jining; Linfen One,4
+423,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,9
+424,Smooth descending,Smooth descending,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen Two,6
+429,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One,6
+430,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One,6
+431,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Gujiao,4
+432,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Gujiao,4
+436,Mountain,Mountain,Xiaoyi; Gujiao; Linfen One,3
+445,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Jiexiu; Lvliang; Caofeidian,8
+446,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Jiexiu; Lvliang; Caofeidian,8
+475,Micro-wave,Micro-wave,Jining; Gujiao; Jiexiu,3
+476,Micro-wave,Micro-wave,Jining; Gujiao,2
+491,Waveform,Waveform,Wuhai; Linfen One; Jiexiu; Caofeidian,4
+492,Waveform,Waveform,Wuhai; Jining; Linfen One; Jiexiu; Caofeidian,5
+495,Micro-wave,Micro-wave,Xiaoyi; Jining; Gujiao; Caofeidian,4
+496,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Caofeidian,8
+523,Smooth descending,Smooth descending,Rizhao; Xiaoyi; Wuhai; Jining; Lvliang; Linfen Two; Caofeidian,7
+524,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Gujiao; Linfen One; Caofeidian,6
+572,Zigzag,Zigzag,Xiaoyi; Wuhai; Gujiao; Linfen One,4
+583,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining; Caofeidian,5
+584,Micro-wave,Micro-wave,Wuhai; Gujiao; Linfen One; Jiexiu; Lvliang,5
+591,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Jiexiu; Caofeidian,5
+592,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Jiexiu; Caofeidian,5
+593,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Linfen One,4
+601,Mountain,Mountain,Jiexiu,1
+641,Micro-wave,Micro-wave,Wuhai; Linfen One; Lvliang; Linfen Two,4
+642,Micro-wave,Micro-wave,Wuhai; Lvliang,2
+649,Micro-wave,Micro-wave,Jining,1
+650,Micro-wave,Micro-wave,Jining; Gujiao,2
+662,Mountain,Mountain,Wuhai,1
+680,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Jining; Gujiao; Caofeidian,4
+701,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Jining; Gujiao; Lvliang,4
+702,Mountain-zigzag mixed,Mountain-zigzag mixed,Jining; Gujiao; Lvliang,3
+722,Micro-wave,Micro-wave,Wuhai,1
+727,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4
+728,Zigzag,Zigzag,Xiaoyi; Wuhai; Jining; Jiexiu; Lvliang; Caofeidian,6
+737,Smooth sloping,Smooth sloping,Gujiao; Jiexiu,2
+738,Smooth sloping,Smooth sloping,Gujiao; Jiexiu,2
+741,Zigzag,Zigzag,Rizhao; Xiaoyi; Wuhai; Jining; Caofeidian,5
+742,Mountain-zigzag mixed,Mountain-zigzag mixed,Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,5
+765,Mountain,Mountain,Wuhai; Jining; Gujiao; Jiexiu; Linfen Two,5
+766,Mountain-zigzag mixed,Mountain-zigzag mixed,Jining; Linfen One,2
+769,Mountain,Mountain,Wuhai; Gujiao; Jiexiu,3
+770,Mountain,Mountain,Wuhai; Gujiao; Linfen One; Jiexiu,4
+777,Mountain,Mountain,Gujiao,1
+778,Mountain,Mountain,Gujiao,1
+799,Mountain-zigzag mixed,Mountain-zigzag mixed,Xiaoyi; Gujiao; Caofeidian,3
+800,Mountain,Mountain,Wuhai; Gujiao; Jiexiu; Caofeidian,4
+815,Smooth descending,Smooth descending,Rizhao; Jining; Linfen Two,3
+816,Smooth descending,Smooth descending,Rizhao; Jining; Linfen Two,3
+833,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu,7
+834,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu,7
+859,Waveform,Waveform,Rizhao; Wuhai; Jining; Caofeidian,4
+860,Micro-wave,Micro-wave,Xiaoyi; Linfen One; Lvliang; Linfen Two,4
+882,Waveform,Waveform,Gujiao; Jiexiu,2
+883,Waveform,Waveform,Wuhai; Gujiao; Jiexiu,3
+891,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Gujiao; Caofeidian,5
+892,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Gujiao; Caofeidian,5
+909,Mountain,Mountain,Jiexiu,1
+913,Zigzag,Zigzag,Jining,1
+914,Zigzag,Zigzag,Jining,1
+918,Waveform,Waveform,Wuhai; Gujiao; Linfen One; Jiexiu,4
+923,Smooth descending,Smooth descending,Rizhao; Jining; Caofeidian,3
+924,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Linfen Two,9
+925,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao,1
+932,Zigzag,Zigzag,Linfen One,1
+943,Zigzag,Zigzag,Jining; Caofeidian,2
+944,Zigzag,Zigzag,Jining; Caofeidian,2
+953,Smooth sloping,Smooth sloping,Gujiao; Jiexiu,2
+954,Smooth sloping,Smooth sloping,Gujiao; Jiexiu,2
+961,Mountain,Mountain,Jiexiu,1
+962,Mountain,Mountain,Jiexiu,1
+970,Zigzag,Zigzag,Xiaoyi; Jiexiu,2
+1009,Zigzag,Zigzag,Jining,1
+1010,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Caofeidian,7
+1019,Mountain-zigzag mixed,Mountain-zigzag mixed,Linfen One; Lvliang,2
+1021,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Gujiao,4
+1031,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Caofeidian,4
+1032,Micro-wave,Micro-wave,Gujiao; Lvliang,2
+1035,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5
+1036,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Linfen One; Lvliang; Caofeidian,6
+1051,Smooth sloping,Smooth sloping,Gujiao; Linfen One; Jiexiu; Lvliang,4
+1052,Smooth sloping,Smooth sloping,Wuhai; Gujiao; Linfen One; Jiexiu; Lvliang,5
+1063,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5
+1064,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5
+1080,Zigzag,Zigzag,Jiexiu,1
+1089,Mountain,Mountain,Wuhai; Linfen One,2
+1090,Mountain,Mountain,Wuhai; Linfen One,2
+1105,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Linfen One; Caofeidian,6
+1106,Micro-wave,Micro-wave,Xiaoyi; Jining; Linfen One; Caofeidian,4
+1108,Mountain,Mountain,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Linfen Two; Caofeidian,9
+1115,Zigzag,Zigzag,Jining; Jiexiu; Caofeidian,3
+1116,Zigzag,Zigzag,Jining; Jiexiu,2
+1117,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Xiaoyi; Wuhai; Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,8
+1145,Waveform,Waveform,Xiaoyi; Wuhai; Gujiao; Jiexiu; Caofeidian,5
+1146,Waveform,Waveform,Xiaoyi; Jining; Gujiao; Lvliang; Caofeidian,5
+1153,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang,4
+1154,Zigzag,Zigzag,Rizhao; Xiaoyi; Wuhai; Jining; Lvliang,5
+1164,Zigzag,Zigzag,Rizhao; Jining; Caofeidian,3
+1169,Mountain-zigzag mixed,Mountain-zigzag mixed,Linfen One; Jiexiu,2
+1170,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Gujiao; Linfen One,3
+1205,Micro-wave,Micro-wave,Linfen One; Lvliang; Linfen Two,3
+1206,Micro-wave,Micro-wave,Wuhai; Linfen One; Jiexiu; Lvliang; Linfen Two,5
+1209,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Caofeidian,6
+1210,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Caofeidian,7
+1213,Micro-wave,Micro-wave,Linfen One; Jiexiu,2
+1214,Micro-wave,Micro-wave,Rizhao; Linfen One,2
+1217,Zigzag,Zigzag,Jiexiu,1
+1237,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai,3
+1249,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Jiexiu; Caofeidian,7
+1250,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Jiexiu; Caofeidian,7
+1260,Zigzag,Zigzag,Wuhai; Gujiao; Linfen One; Jiexiu; Linfen Two,5
+1279,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Linfen One; Jiexiu,5
+1280,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Linfen One,4
+1287,Zigzag,Zigzag,Jining,1
+1289,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Jining; Linfen One; Caofeidian,4
+1291,Waveform,Waveform,Wuhai; Gujiao; Lvliang; Caofeidian,4
+1300,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining; Linfen One,5
+1305,Micro-wave,Micro-wave,Jiexiu; Lvliang; Linfen Two; Caofeidian,4
+1306,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining,4
+1309,Micro-wave,Micro-wave,Xiaoyi; Jining,2
+1310,Micro-wave,Micro-wave,Xiaoyi; Jining,2
+1319,Smooth sloping,Smooth sloping,Rizhao; Gujiao; Linfen One; Jiexiu,4
+1321,Waveform,Waveform,Xiaoyi; Jining; Linfen One,3
+1322,Micro-wave,Micro-wave,Wuhai; Lvliang; Linfen Two; Caofeidian,4
+1324,Mountain-zigzag mixed,Mountain-zigzag mixed,Xiaoyi; Wuhai; Jining; Gujiao; Lvliang,5
+1327,Zigzag,Zigzag,Jining; Lvliang,2
+1328,Zigzag,Zigzag,Jining; Lvliang,2
+1336,Mountain,Mountain,Lvliang,1
+1337,Mountain,Mountain,Jiexiu,1
+1338,Mountain,Mountain,Jiexiu,1
+1339,Zigzag,Zigzag,Rizhao; Xiaoyi; Wuhai; Jining; Caofeidian,5
+1340,Zigzag,Zigzag,Rizhao; Xiaoyi; Wuhai; Jining; Caofeidian,5
+1349,Micro-wave,Micro-wave,Jining; Linfen One,2
+1350,Micro-wave,Micro-wave,Jining; Linfen One,2
+1363,Mountain,Mountain,Caofeidian,1
+1364,Mountain,Mountain,Caofeidian,1
+1383,Zigzag,Zigzag,Jining; Caofeidian,2
+1384,Zigzag,Zigzag,Jining; Caofeidian,2
+1385,Zigzag,Zigzag,Jining; Caofeidian,2
+1386,Zigzag,Zigzag,Jining; Caofeidian,2
+1389,Waveform,Waveform,Wuhai; Linfen One; Jiexiu; Caofeidian,4
+1390,Waveform,Waveform,Jiexiu; Caofeidian,2
+1393,Mountain,Mountain,Linfen One,1
+1394,Mountain,Mountain,Linfen One,1
+1407,Invalid,Invalid,Rizhao; Xiaoyi; Gujiao; Linfen One; Jiexiu,5
+1411,Zigzag,Zigzag,Linfen One; Lvliang,2
+1412,Zigzag,Zigzag,Xiaoyi; Gujiao; Linfen One; Jiexiu; Linfen Two,5
+1431,Micro-wave,Micro-wave,Jining; Caofeidian,2
+1432,Micro-wave,Micro-wave,Jining; Caofeidian,2
+1446,Mountain,Mountain,Jiexiu,1
+1471,Mountain-zigzag mixed,Mountain-zigzag mixed,Lvliang,1
+1475,Zigzag,Zigzag,Jining,1
+1479,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining,4
+1480,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining,4
+1482,Micro-wave,Micro-wave,Rizhao; Xiaoyi,2
+1489,Zigzag,Zigzag,Jining; Caofeidian,2
+1490,Zigzag,Zigzag,Jining; Caofeidian,2
+1497,Smooth sloping,Smooth sloping,Rizhao; Jining,2
+1527,Smooth sloping,Smooth sloping,Linfen One; Jiexiu,2
+1528,Smooth sloping,Smooth sloping,Jiexiu,1
+1565,Zigzag,Zigzag,Jining; Lvliang,2
+1566,Zigzag,Zigzag,Jining; Lvliang,2
+1567,Mountain-zigzag mixed,Mountain-zigzag mixed,Jining,1
+1568,Mountain-zigzag mixed,Mountain-zigzag mixed,Jining,1
+1577,Waveform,Waveform,Jining,1
+1585,Mountain,Mountain,Linfen One; Jiexiu,2
+1586,Mountain,Mountain,Linfen One,1
+1603,Micro-wave,Micro-wave,Wuhai; Jining,2
+1604,Micro-wave,Micro-wave,Wuhai; Jining,2
+1631,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5
+1632,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5
+1661,Zigzag,Zigzag,Wuhai; Jiexiu; Linfen Two,3
+1662,Zigzag,Zigzag,Wuhai,1
+1663,Smooth sloping,Smooth sloping,Linfen One,1
+1664,Smooth sloping,Smooth sloping,Linfen One,1
+1701,Micro-wave,Micro-wave,Wuhai; Jining; Linfen One; Jiexiu,4
+1702,Micro-wave,Micro-wave,Wuhai; Jining; Linfen One; Lvliang,4
+1707,Smooth sloping,Smooth sloping,Linfen Two,1
+1708,Smooth sloping,Smooth sloping,Linfen Two,1
+1728,Mountain,Mountain,Wuhai,1
+1730,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Caofeidian,4
+1749,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining,4
+1750,Waveform,Waveform,Rizhao; Xiaoyi; Jining,3
+1766,Mountain,Mountain,Gujiao; Linfen One; Jiexiu; Linfen Two,4
+1771,Mountain,Mountain,Xiaoyi; Wuhai; Jining; Gujiao; Lvliang; Linfen Two,6
+1777,Zigzag,Zigzag,Jining; Caofeidian,2
+1783,Invalid,Invalid,Rizhao; Jiexiu,2
+1784,Invalid,Invalid,Rizhao; Jiexiu,2
+1801,Mountain,Mountain,Rizhao; Wuhai; Jiexiu,3
+1802,Mountain,Mountain,Rizhao; Wuhai; Jiexiu,3
+1807,Waveform,Waveform,Rizhao; Linfen One,2
+1808,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4
+1810,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Linfen Two; Caofeidian,10
+1819,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5
+1820,Waveform,Waveform,Wuhai; Jiexiu; Caofeidian,3
+1822,Zigzag,Zigzag,Jining; Lvliang; Caofeidian,3
+1833,Mountain,Mountain,Xiaoyi; Wuhai; Linfen One; Jiexiu; Linfen Two,5
+1837,Zigzag,Zigzag,Jining; Gujiao; Caofeidian,3
+1842,Waveform,Waveform,Xiaoyi; Wuhai; Gujiao; Linfen One; Jiexiu; Caofeidian,6
+1845,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Caofeidian,7
+1846,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Caofeidian,7
+1867,Mountain,Mountain,Gujiao; Jiexiu,2
+1868,Mountain,Mountain,Gujiao; Jiexiu,2
+1883,Mountain,Mountain,Jiexiu,1
+1884,Mountain,Mountain,Jiexiu,1
+1885,Zigzag,Zigzag,Jiexiu,1
+1886,Zigzag,Zigzag,Jiexiu,1
+1907,Micro-wave,Micro-wave,Rizhao; Jining; Gujiao,3
+1908,Micro-wave,Micro-wave,Rizhao; Jining; Gujiao,3
+1927,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining; Caofeidian,5
+1928,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5
+1945,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,9
+1946,Smooth descending,Smooth descending,Rizhao; Wuhai; Jining; Linfen Two,4
+1959,Zigzag,Zigzag,Jining,1
+1960,Zigzag,Zigzag,Jining,1
+1965,Zigzag-mountain mixed,Zigzag-mountain mixed,Rizhao; Jining; Gujiao; Lvliang; Caofeidian,5
+1966,Mountain-zigzag mixed,Mountain-zigzag mixed,Xiaoyi; Jining; Linfen One; Lvliang; Caofeidian,5
+1979,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4
+1980,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4
+1981,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Caofeidian,8
+1991,Zigzag,Zigzag,Lvliang; Caofeidian,2
+1992,Zigzag,Zigzag,Lvliang; Caofeidian,2
+1993,Mountain,Mountain,Linfen One,1
+1994,Mountain,Mountain,Linfen One,1
+2009,Waveform,Waveform,Xiaoyi; Jining,2
+2010,Waveform,Waveform,Rizhao; Xiaoyi; Jining,3
+2035,Mountain,Mountain,Wuhai; Gujiao; Jiexiu,3
+2036,Mountain,Mountain,Wuhai; Gujiao,2
+2060,Zigzag,Zigzag,Xiaoyi,1
+2127,Micro-wave,Micro-wave,Wuhai; Gujiao; Linfen One; Lvliang; Linfen Two,5
+2128,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Jiexiu; Caofeidian,5
+2133,Mountain,Mountain,Linfen One; Jiexiu,2
+2134,Mountain,Mountain,Linfen One,1
+2141,Zigzag,Zigzag,Caofeidian,1
+2142,Zigzag,Zigzag,Jining; Caofeidian,2
+2157,Mountain,Mountain,Xiaoyi; Wuhai; Gujiao; Linfen Two,4
+2158,Mountain,Mountain,Xiaoyi; Wuhai; Gujiao; Linfen Two,4
+2181,Micro-wave,Micro-wave,Rizhao; Jining; Gujiao,3
+2182,Micro-wave,Micro-wave,Gujiao,1
+2183,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Caofeidian,8
+2184,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Caofeidian,8
+2187,Mountain,Mountain,Xiaoyi; Wuhai; Gujiao; Jiexiu; Linfen Two,5
+2207,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Jining,2
+2208,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Jining; Linfen One,3
+2229,Micro-wave,Micro-wave,Linfen One; Lvliang; Caofeidian,3
+2251,Smooth sloping,Smooth sloping,Linfen One; Jiexiu,2
+2252,Smooth sloping,Smooth sloping,Linfen One; Jiexiu,2
+2263,Waveform,Waveform,Rizhao; Jining; Caofeidian,3
+2264,Waveform,Waveform,Rizhao; Caofeidian,2
+2269,Micro-wave,Micro-wave,Jining; Caofeidian,2
+2270,Micro-wave,Micro-wave,Jining; Caofeidian,2
+2285,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Caofeidian,4
+2286,Micro-wave,Micro-wave,Linfen One,1
+2299,Smooth descending,Smooth descending,Rizhao,1
+2300,Smooth descending,Smooth descending,Rizhao,1
+2311,Smooth sloping,Smooth sloping,Linfen One,1
+2329,Waveform,Waveform,Wuhai; Gujiao; Jiexiu; Linfen Two,4
+2330,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Linfen One; Caofeidian,5
+2341,Mountain,Mountain,Xiaoyi; Linfen One; Jiexiu,3
+2342,Mountain,Mountain,Xiaoyi; Linfen One; Jiexiu,3
+2346,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Linfen Two; Caofeidian,10
+2379,Mountain,Mountain,Wuhai; Jiexiu,2
+2380,Mountain,Mountain,Wuhai; Jiexiu,2
+2399,Zigzag-mountain mixed,Zigzag-mountain mixed,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu,7
+2400,Waveform,Waveform,Wuhai; Jiexiu; Lvliang; Caofeidian,4
+2401,Micro-wave,Micro-wave,Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Caofeidian,6
+2402,Micro-wave,Micro-wave,Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Caofeidian,6
+2412,Zigzag,Zigzag,Rizhao,1
+2451,Zigzag,Zigzag,Xiaoyi; Jining; Linfen One; Jiexiu; Lvliang; Caofeidian,6
+2452,Zigzag,Zigzag,Xiaoyi; Jining; Linfen One; Jiexiu; Lvliang; Caofeidian,6
+2453,Mountain,Mountain,Rizhao; Jining; Jiexiu; Linfen Two,4
+2454,Mountain,Mountain,Rizhao; Jining; Jiexiu; Linfen Two,4
+2463,Zigzag,Zigzag,Rizhao; Jining; Caofeidian,3
+2464,Zigzag,Zigzag,Rizhao; Jining; Caofeidian,3
+2487,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Gujiao; Caofeidian,5
+2488,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Caofeidian,6
+2497,Micro-wave,Micro-wave,Rizhao,1
+2498,Zigzag,Zigzag,Caofeidian,1
+2535,Mountain,Mountain,Caofeidian,1
+2536,Mountain,Mountain,Xiaoyi; Gujiao; Linfen Two; Caofeidian,4
+2559,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Linfen Two; Caofeidian,10
+2573,Zigzag,Zigzag,Linfen One; Linfen Two,2
+2575,Mountain,Mountain,Wuhai; Linfen One; Jiexiu,3
+2576,Mountain,Mountain,Wuhai; Linfen One; Jiexiu,3
+2581,Micro-wave,Micro-wave,Rizhao; Jining; Gujiao; Caofeidian,4
+2582,Micro-wave,Micro-wave,Rizhao; Jining; Gujiao; Caofeidian,4
+2585,Zigzag,Zigzag,Jining,1
+2614,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Gujiao; Lvliang,5
+2621,Mountain,Mountain,Rizhao; Xiaoyi; Jining; Linfen One; Jiexiu; Linfen Two; Caofeidian,7
+2622,Mountain,Mountain,Rizhao; Xiaoyi; Jining; Linfen One; Jiexiu; Linfen Two; Caofeidian,7
+2659,Micro-wave,Micro-wave,Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Linfen Two; Caofeidian,9
+2661,Mountain,Mountain,Gujiao,1
+2662,Mountain,Mountain,Gujiao; Jiexiu,2
+2673,Zigzag,Zigzag,Jining,1
+2674,Zigzag,Zigzag,Jining,1
+2675,Waveform,Waveform,Rizhao; Gujiao; Linfen One; Jiexiu,4
+2676,Waveform,Waveform,Rizhao; Gujiao; Linfen One; Jiexiu,4
+2699,Mountain,Mountain,Wuhai,1
+2726,Mountain,Mountain,Jiexiu,1
+2735,Smooth sloping,Smooth sloping,Jiexiu,1
+2736,Smooth sloping,Smooth sloping,Caofeidian,1
+2761,Zigzag,Zigzag,Jining; Lvliang,2
+2800,Zigzag,Zigzag,Gujiao,1
+2825,Micro-wave,Micro-wave,Jining; Gujiao,2
+2826,Micro-wave,Micro-wave,Jining; Gujiao; Jiexiu,3
+2843,Waveform,Waveform,Rizhao; Wuhai; Gujiao; Jiexiu; Caofeidian,5
+2880,Zigzag,Zigzag,Xiaoyi; Jining; Caofeidian,3
+2903,Invalid,Invalid,Rizhao; Jiexiu,2
+2904,Invalid,Invalid,Rizhao; Jiexiu,2
+2913,Zigzag,Zigzag,Jining; Linfen One; Caofeidian,3
+2914,Zigzag,Zigzag,Jining; Linfen One; Caofeidian,3
+2929,Micro-wave,Micro-wave,Jiexiu; Lvliang,2
+2952,Mountain,Mountain,Linfen One,1
+2985,Zigzag,Zigzag,Xiaoyi; Jining; Linfen One; Lvliang; Caofeidian,5
+2986,Zigzag,Zigzag,Xiaoyi; Jining; Linfen One; Lvliang; Caofeidian,5
+2993,Invalid,Invalid,Linfen One,1
+2994,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Gujiao,4
+3045,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Caofeidian,4
+3046,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Linfen One; Caofeidian,5
+3107,Mountain,Mountain,Rizhao,1
+3108,Mountain,Mountain,Rizhao,1
+3111,Zigzag,Zigzag,Jining; Lvliang; Caofeidian,3
+3112,Zigzag,Zigzag,Jining; Lvliang; Caofeidian,3
+3131,Waveform,Waveform,Rizhao,1
+3132,Waveform,Waveform,Rizhao,1
+3161,Zigzag,Zigzag,Jining; Caofeidian,2
+3162,Zigzag,Zigzag,Jining; Caofeidian,2
+3167,Mountain,Mountain,Xiaoyi; Linfen One; Jiexiu,3
+3168,Zigzag-mountain mixed,Zigzag-mountain mixed,Caofeidian,1
+3182,Mountain,Mountain,Jining; Gujiao; Linfen One,3
+3185,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Jiexiu,4
+3186,Micro-wave,Micro-wave,Wuhai; Gujiao; Jiexiu; Lvliang; Linfen Two; Caofeidian,6
+3191,Mountain-zigzag mixed,Mountain-zigzag mixed,Jining; Linfen One,2
+3199,Mountain,Mountain,Wuhai,1
+3200,Mountain,Mountain,Wuhai; Gujiao,2
+3227,Zigzag,Zigzag,Jining; Caofeidian,2
+3239,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5
+3240,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Gujiao; Caofeidian,5
+3245,Waveform,Waveform,Wuhai; Jiexiu,2
+3246,Zigzag,Zigzag,Xiaoyi; Wuhai; Jining; Caofeidian,4
+3261,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5
+3262,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5
+3276,Mountain-zigzag mixed,Mountain-zigzag mixed,Xiaoyi; Jining; Gujiao; Caofeidian,4
+3289,Micro-wave,Micro-wave,Rizhao; Jining,2
+3290,Micro-wave,Micro-wave,Rizhao; Jining; Lvliang,3
+3356,Smooth sloping,Smooth sloping,Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,5
+3360,Waveform,Waveform,Rizhao; Xiaoyi; Jiexiu,3
+3379,Micro-wave,Micro-wave,Xiaoyi; Jining; Gujiao; Linfen One,4
+3380,Micro-wave,Micro-wave,Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu,6
+3423,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Gujiao; Linfen One,5
+3424,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One,6
+3431,Waveform,Waveform,Wuhai; Jiexiu; Caofeidian,3
+3432,Waveform,Waveform,Wuhai; Jiexiu; Caofeidian,3
+3437,Smooth sloping,Smooth sloping,Xiaoyi; Gujiao; Linfen One; Jiexiu,4
+3438,Smooth sloping,Smooth sloping,Xiaoyi; Gujiao; Linfen One; Jiexiu,4
+3444,Waveform,Waveform,Rizhao; Wuhai; Linfen One; Jiexiu; Caofeidian,5
+3447,Smooth descending,Smooth descending,Rizhao; Jining,2
+3448,Smooth descending,Smooth descending,Rizhao; Jining,2
+3449,Zigzag,Zigzag,Jining; Lvliang,2
+3450,Zigzag,Zigzag,Jining; Lvliang,2
+3485,Smooth sloping,Smooth sloping,Linfen One; Jiexiu; Lvliang; Linfen Two,4
+3507,Mountain,Mountain,Jiexiu,1
+3527,Waveform,Waveform,Xiaoyi; Gujiao; Linfen One; Jiexiu,4
+3528,Waveform,Waveform,Gujiao; Linfen One; Jiexiu; Linfen Two,4
+3532,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Caofeidian,4
+3542,Waveform,Waveform,Rizhao; Wuhai; Jining; Caofeidian,4
+3566,Mountain,Mountain,Jining,1
+3569,Zigzag,Zigzag,Caofeidian,1
+3570,Zigzag,Zigzag,Caofeidian,1
+3582,Zigzag,Zigzag,Gujiao,1
+3589,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Caofeidian,4
+3590,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Caofeidian,4
+3602,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Lvliang,7
+3613,Waveform,Waveform,Wuhai; Caofeidian,2
+3614,Zigzag,Zigzag,Jining; Linfen One; Jiexiu; Lvliang; Caofeidian,5
+3625,Zigzag,Zigzag,Caofeidian,1
+3631,Mountain,Mountain,Xiaoyi; Wuhai; Gujiao; Jiexiu; Linfen Two,5
+3632,Mountain,Mountain,Xiaoyi; Wuhai; Gujiao; Jiexiu; Linfen Two,5
+3640,Zigzag,Zigzag,Linfen Two,1
+3677,Waveform,Waveform,Wuhai; Gujiao; Jiexiu; Caofeidian,4
+3678,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Linfen Two; Caofeidian,6
+3683,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5
+3684,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5
+3697,Waveform,Waveform,Wuhai; Linfen One; Jiexiu,3
+3701,Mountain,Mountain,Rizhao; Jining,2
+3702,Mountain,Mountain,Rizhao; Jining,2
+3715,Waveform,Waveform,Rizhao; Linfen One; Caofeidian,3
+3716,Zigzag,Zigzag,Xiaoyi; Jining; Gujiao; Caofeidian,4
+3721,Mountain,Mountain,Jining,1
+3722,Zigzag-mountain mixed,Zigzag-mountain mixed,Rizhao; Xiaoyi; Jining; Gujiao; Linfen One; Lvliang; Caofeidian,7
+3732,Zigzag,Zigzag,Jining; Caofeidian,2
+3733,Smooth sloping,Smooth sloping,Xiaoyi; Linfen One; Jiexiu; Lvliang,4
+3734,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Linfen Two; Caofeidian,10
+3779,Zigzag,Zigzag,Xiaoyi; Jining; Caofeidian,3
+3780,Zigzag,Zigzag,Xiaoyi; Jining; Caofeidian,3
+3817,Waveform,Waveform,Xiaoyi; Jining; Caofeidian,3
+3818,Waveform,Waveform,Xiaoyi; Jining; Gujiao; Jiexiu; Caofeidian,5
+3825,Mountain,Mountain,Rizhao; Jiexiu,2
+3826,Mountain,Mountain,Rizhao,1
+3835,Waveform,Waveform,Rizhao; Wuhai; Linfen One; Caofeidian,4
+3836,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Caofeidian,4
+3853,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4
+3854,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4
+3861,Smooth descending,Smooth descending,Rizhao; Jining,2
+3862,Zigzag,Zigzag,Jining,1
+3895,Mountain,Mountain,Rizhao; Jiexiu; Lvliang; Linfen Two,4
+3896,Mountain,Mountain,Rizhao,1
+3899,Micro-wave,Micro-wave,Jining; Gujiao,2
+3900,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Linfen Two; Caofeidian,5
+3905,Waveform,Waveform,Wuhai; Jiexiu,2
+3906,Waveform,Waveform,Wuhai; Jiexiu,2
+3913,Mountain,Mountain,Linfen One; Lvliang,2
+3914,Mountain,Mountain,Linfen One,1
+3925,Mountain,Mountain,Xiaoyi; Jiexiu,2
+3926,Mountain,Mountain,Jiexiu,1
+3953,Micro-wave,Micro-wave,Wuhai; Gujiao; Jiexiu; Caofeidian,4
+3954,Micro-wave,Micro-wave,Wuhai; Gujiao; Jiexiu; Caofeidian,4
+3973,Mountain,Mountain,Jining,1
+3974,Mountain,Mountain,Jining,1
+3983,Mountain,Mountain,Jiexiu,1
+3984,Mountain,Mountain,Jiexiu,1
+3987,Zigzag,Zigzag,Jining; Jiexiu,2
+3988,Zigzag,Zigzag,Jining; Jiexiu,2
+3989,Smooth sloping,Smooth sloping,Linfen One; Jiexiu,2
+3990,Smooth sloping,Smooth sloping,Linfen One; Jiexiu,2
+4039,Smooth descending,Smooth descending,Rizhao; Jining,2
+4040,Zigzag,Zigzag,Jining; Caofeidian,2
+4045,Mountain,Mountain,Wuhai; Gujiao; Linfen Two,3
+4071,Zigzag,Zigzag,Jiexiu,1
+4077,Smooth descending,Smooth descending,Rizhao; Jining; Lvliang,3
+4078,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Linfen Two; Caofeidian,9
+4079,Mountain,Mountain,Jiexiu,1
+4094,Zigzag,Zigzag,Linfen One; Jiexiu,2
+4096,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Jining; Gujiao; Linfen One; Jiexiu; Caofeidian,7
+4131,Mountain,Mountain,Gujiao; Linfen One; Jiexiu,3
+4148,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Linfen Two; Caofeidian,6
+4171,Mountain,Mountain,Rizhao; Wuhai; Jining; Gujiao; Jiexiu; Linfen Two,6
+4172,Zigzag,Zigzag,Jining; Caofeidian,2
+4187,Zigzag,Zigzag,Caofeidian,1
+4188,Zigzag,Zigzag,Caofeidian,1
+4197,Zigzag,Zigzag,Rizhao; Jining; Linfen Two; Caofeidian,4
+4206,Mountain,Mountain,Jiexiu,1
+4227,Mountain,Mountain,Linfen One,1
+4233,Waveform,Waveform,Wuhai; Gujiao; Linfen One; Jiexiu; Caofeidian,5
+4234,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Linfen Two; Caofeidian,6
+4245,Zigzag,Zigzag,Jining,1
+4246,Zigzag,Zigzag,Jining,1
+4252,Smooth sloping,Smooth sloping,Gujiao; Linfen One; Jiexiu; Lvliang; Linfen Two,5
+4277,Mountain,Mountain,Xiaoyi; Linfen Two,2
+4278,Mountain,Mountain,Xiaoyi; Linfen One; Jiexiu; Linfen Two,4
+4295,Micro-wave,Micro-wave,Wuhai; Jiexiu; Linfen Two,3
+4296,Micro-wave,Micro-wave,Jining,1
+4311,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Caofeidian,8
+4328,Mountain,Mountain,Rizhao; Xiaoyi; Wuhai; Linfen Two,4
+4354,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,9
+4361,Smooth descending,Smooth descending,Rizhao; Jining; Linfen Two; Caofeidian,4
+4362,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,9
+4370,Mountain,Mountain,Jining; Gujiao,2
+4371,Micro-wave,Micro-wave,Rizhao; Jining; Linfen One,3
+4372,Micro-wave,Micro-wave,Rizhao; Jining; Linfen One,3
+4387,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang,8
+4388,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang,8
+4391,Waveform,Waveform,Xiaoyi,1
+4392,Waveform,Waveform,Xiaoyi; Jiexiu,2
+4395,Zigzag,Zigzag,Jining,1
+4396,Zigzag,Zigzag,Jining,1
+4397,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,9
+4398,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,9
+4401,Smooth descending,Smooth descending,Rizhao; Jining; Linfen Two; Caofeidian,4
+4419,Mountain,Mountain,Rizhao; Xiaoyi; Wuhai; Gujiao; Linfen One; Jiexiu; Linfen Two,7
+4420,Smooth sloping,Smooth sloping,Xiaoyi; Linfen One; Jiexiu; Lvliang; Linfen Two; Caofeidian,6
+4421,Micro-wave,Micro-wave,Jiexiu; Lvliang; Linfen Two,3
+4422,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Gujiao; Caofeidian,5
+4426,Waveform,Waveform,Jining; Jiexiu; Caofeidian,3
+4427,Waveform,Waveform,Wuhai; Gujiao; Jiexiu,3
+4447,Zigzag,Zigzag,Rizhao; Xiaoyi; Wuhai; Jining; Jiexiu; Linfen Two,6
+4448,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,8
+4465,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5
+4466,Waveform,Waveform,Wuhai; Gujiao; Linfen One; Jiexiu,4
+4469,Mountain,Mountain,Xiaoyi; Jiexiu; Lvliang; Linfen Two,4
+4470,Mountain,Mountain,Xiaoyi; Jiexiu; Lvliang; Linfen Two,4
+4483,Smooth descending,Smooth descending,Rizhao; Xiaoyi; Jining; Linfen Two; Caofeidian,5
+4484,Smooth descending,Smooth descending,Rizhao; Xiaoyi; Jining; Linfen Two; Caofeidian,5
+4493,Zigzag,Zigzag,Jining; Lvliang; Caofeidian,3
+4517,Zigzag,Zigzag,Caofeidian,1
+4518,Zigzag,Zigzag,Jiexiu; Caofeidian,2
+4519,Zigzag,Zigzag,Rizhao; Jining; Jiexiu; Lvliang,4
+4520,Zigzag,Zigzag,Rizhao; Jining; Lvliang,3

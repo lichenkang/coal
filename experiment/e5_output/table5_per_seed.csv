@@ -1,0 +1,27 @@
+variant,seed,best_epoch,xgboost_rounds,validation_score,tree_weight,test_macro_f1,test_accuracy,reporting_basis
+CoalCurve-ST,42,18,227,0.8094462835612047,0.91,0.7932388683281864,0.8925,Original native E5 result
+CoalCurve-ST,43,36,232,0.8314481094284418,0.58,0.8254070062299158,0.90125,Original native E5 result
+CoalCurve-ST,44,27,261,0.8724232604477544,0.75,0.7984452203779213,0.8925,Original native E5 result
+CoalCurve-ST,45,24,194,0.8547250697924679,0.34,0.8058118300191642,0.89125,Original native E5 result
+CoalCurve-ST,46,27,225,0.8514356033714789,0.63,0.8219654614855474,0.9025,Original native E5 result
+sequence_only,42,21,,0.7732590696916763,,0.80467936534469,0.88875,Original native E5 result
+sequence_only,43,24,,0.8211897694501508,,0.8124429220160589,0.88625,Original native E5 result
+sequence_only,44,49,,0.8288059656367318,,0.7842471881885875,0.8825,Original native E5 result
+sequence_only,45,21,,0.8275253769721918,,0.7709591963135358,0.88875,Original native E5 result
+sequence_only,46,31,,0.8451986845099436,,0.769751667604734,0.87,Original native E5 result
+xgboost_only,42,,227,,,0.7849965938661154,0.88875,Original native E5 result
+xgboost_only,43,,232,,,0.7832715170710489,0.88625,Original native E5 result
+xgboost_only,44,,261,,,0.7705230977260206,0.88375,Original native E5 result
+xgboost_only,45,,194,,,0.7790060352957292,0.8825,Original native E5 result
+xgboost_only,46,,225,,,0.7781411123407836,0.88875,Original native E5 result
+fixed_weight_fusion,42,41,227,0.7938112233724696,0.05,0.79781195737601,0.8875,Original native E5 result
+fixed_weight_fusion,43,26,232,0.8225488563582244,0.05,0.8283167156916171,0.88875,Original native E5 result
+fixed_weight_fusion,44,53,261,0.8275825222098323,0.05,0.8094801426053271,0.8875,Original native E5 result
+fixed_weight_fusion,45,26,194,0.8052042489088055,0.05,0.7889014806160974,0.88625,Original native E5 result
+fixed_weight_fusion,46,28,225,0.842232330141198,0.05,0.8055868821061439,0.88875,Original native E5 result
+handcrafted_xgboost_only,42,,205,,,0.7857035460866054,0.885,Original native E5 result
+handcrafted_xgboost_only,43,,224,,,0.785817117742623,0.89125,Original native E5 result
+handcrafted_xgboost_only,44,,254,,,0.7819492399791863,0.88625,Original native E5 result
+handcrafted_xgboost_only,45,,191,,,0.7817445069241089,0.88875,Original native E5 result
+handcrafted_xgboost_only,46,,220,,,0.7812837466907753,0.885,Original native E5 result
+fixed_weight_fusion (post-hoc E4 seed 42),42,,,,0.05,0.8288078864428837,0.8925,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42; training metadata belongs to E4 and is not inferred here

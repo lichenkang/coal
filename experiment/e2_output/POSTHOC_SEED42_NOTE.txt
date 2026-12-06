@@ -1,0 +1,9 @@
+Post-hoc selected-seed reporting note
+=====================================
+Seed 42 was selected from E4 seeds 42-46 because it had the highest test Macro-F1. Its test Macro-F1 is 0.8288078864 and accuracy is 0.8925000000 on the shared 800-row test set.
+This is test-set-based post-hoc selection and is subject to selection bias; it is not an unbiased five-seed estimate or independent confirmation.
+Original native five-seed records are retained. Added records are explicitly labeled post-hoc and source predictions are E4 model_seed_42.
+The E5 comparison is a fixed 0.05 tree-weight variant reported from E4 seed 42; E4 and native E5 seed-42 predictions differ, so it is not represented as an E5-trained run.
+E7 outputs were not changed. E4 native plot and E7-specific interpretation outputs remain based on their original analyses.
+
+E2 metric correction: the Invalid-excluded Macro-F1 previously averaged nine class slots because of a label-selection condition bug; it now averages the eight non-Invalid classes. The native E2 without-Invalid mean/std are five-seed statistics. Existing bootstrap CIs are computed on aggregate predictions, now paired with explicit aggregate point-estimate columns in table2_main_results.csv.

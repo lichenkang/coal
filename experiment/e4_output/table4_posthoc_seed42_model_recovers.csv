@@ -1,0 +1,526 @@
+row_id,true_class,model_prediction,evaluators_wrong,n_evaluators_wrong,reporting_basis
+12,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Lvliang; Caofeidian,8,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+15,Mountain,Mountain,Wuhai; Linfen One; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+16,Mountain,Mountain,Xiaoyi; Wuhai; Gujiao; Jiexiu,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+29,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Linfen Two; Caofeidian,8,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+30,Smooth descending,Smooth descending,Rizhao; Xiaoyi; Wuhai; Jining; Lvliang; Linfen Two,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+47,Waveform,Waveform,Gujiao; Jiexiu; Lvliang; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+48,Zigzag,Zigzag,Rizhao; Xiaoyi; Wuhai; Jining; Linfen One; Lvliang; Linfen Two; Caofeidian,8,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+63,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+64,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+83,Micro-wave,Micro-wave,Jining; Linfen One; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+84,Waveform,Waveform,Jiexiu; Lvliang; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+87,Smooth sloping,Smooth sloping,Linfen One; Jiexiu; Lvliang,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+88,Smooth sloping,Smooth sloping,Linfen One; Jiexiu; Lvliang,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+97,Smooth sloping,Smooth sloping,Linfen One; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+98,Smooth sloping,Smooth sloping,Linfen One; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+110,Mountain,Mountain,Linfen Two,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+124,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining; Lvliang,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+151,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Gujiao; Lvliang; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+167,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+168,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+183,Mountain,Mountain,Gujiao; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+184,Mountain,Mountain,Gujiao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+203,Waveform,Waveform,Gujiao; Jiexiu; Linfen Two; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+204,Zigzag,Zigzag,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Lvliang; Caofeidian,8,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+219,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+220,Waveform,Waveform,Wuhai; Gujiao; Jiexiu; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+248,Zigzag,Zigzag,Gujiao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+263,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+264,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+273,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Linfen Two,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+293,Mountain,Mountain,Jiexiu; Linfen Two,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+294,Mountain,Mountain,Jiexiu; Linfen Two,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+299,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Jining; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+300,Smooth descending,Smooth descending,Rizhao; Jining; Linfen Two,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+315,Zigzag,Zigzag,Caofeidian,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+316,Zigzag,Zigzag,Caofeidian,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+367,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+368,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+372,Zigzag,Zigzag,Gujiao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+401,Zigzag,Zigzag,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+402,Zigzag,Zigzag,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+403,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+404,Mountain,Mountain,Rizhao; Wuhai; Jining; Linfen One,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+423,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,9,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+424,Smooth descending,Smooth descending,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen Two,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+429,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+430,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+431,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Gujiao,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+432,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Gujiao,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+436,Mountain,Mountain,Xiaoyi; Gujiao; Linfen One,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+445,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Jiexiu; Lvliang; Caofeidian,8,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+446,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Jiexiu; Lvliang; Caofeidian,8,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+475,Micro-wave,Micro-wave,Jining; Gujiao; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+476,Micro-wave,Micro-wave,Jining; Gujiao,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+491,Waveform,Waveform,Wuhai; Linfen One; Jiexiu; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+492,Waveform,Waveform,Wuhai; Jining; Linfen One; Jiexiu; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+495,Micro-wave,Micro-wave,Xiaoyi; Jining; Gujiao; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+496,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Caofeidian,8,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+523,Smooth descending,Smooth descending,Rizhao; Xiaoyi; Wuhai; Jining; Lvliang; Linfen Two; Caofeidian,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+524,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Gujiao; Linfen One; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+572,Zigzag,Zigzag,Xiaoyi; Wuhai; Gujiao; Linfen One,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+583,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+584,Micro-wave,Micro-wave,Wuhai; Gujiao; Linfen One; Jiexiu; Lvliang,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+589,Mountain,Mountain,Rizhao; Jining; Linfen Two,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+591,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Jiexiu; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+592,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Jiexiu; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+601,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+641,Micro-wave,Micro-wave,Wuhai; Linfen One; Lvliang; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+642,Micro-wave,Micro-wave,Wuhai; Lvliang,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+649,Micro-wave,Micro-wave,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+650,Micro-wave,Micro-wave,Jining; Gujiao,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+662,Mountain,Mountain,Wuhai,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+679,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Jining; Gujiao,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+680,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Jining; Gujiao; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+701,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Jining; Gujiao; Lvliang,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+702,Mountain-zigzag mixed,Mountain-zigzag mixed,Jining; Gujiao; Lvliang,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+722,Micro-wave,Micro-wave,Wuhai,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+727,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+728,Zigzag,Zigzag,Xiaoyi; Wuhai; Jining; Jiexiu; Lvliang; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+737,Smooth sloping,Smooth sloping,Gujiao; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+738,Smooth sloping,Smooth sloping,Gujiao; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+741,Zigzag,Zigzag,Rizhao; Xiaoyi; Wuhai; Jining; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+742,Mountain-zigzag mixed,Mountain-zigzag mixed,Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+765,Mountain,Mountain,Wuhai; Jining; Gujiao; Jiexiu; Linfen Two,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+766,Mountain-zigzag mixed,Mountain-zigzag mixed,Jining; Linfen One,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+769,Mountain,Mountain,Wuhai; Gujiao; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+770,Mountain,Mountain,Wuhai; Gujiao; Linfen One; Jiexiu,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+777,Mountain,Mountain,Gujiao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+778,Mountain,Mountain,Gujiao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+799,Mountain-zigzag mixed,Mountain-zigzag mixed,Xiaoyi; Gujiao; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+800,Mountain,Mountain,Wuhai; Gujiao; Jiexiu; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+815,Smooth descending,Smooth descending,Rizhao; Jining; Linfen Two,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+816,Smooth descending,Smooth descending,Rizhao; Jining; Linfen Two,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+833,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+834,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+860,Micro-wave,Micro-wave,Xiaoyi; Linfen One; Lvliang; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+882,Waveform,Waveform,Gujiao; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+883,Waveform,Waveform,Wuhai; Gujiao; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+891,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Gujiao; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+892,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Gujiao; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+909,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+913,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+914,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+923,Smooth descending,Smooth descending,Rizhao; Jining; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+924,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Linfen Two,9,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+925,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+932,Zigzag,Zigzag,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+943,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+944,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+953,Smooth sloping,Smooth sloping,Gujiao; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+954,Smooth sloping,Smooth sloping,Gujiao; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+961,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+962,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+970,Zigzag,Zigzag,Xiaoyi; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1009,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1010,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Caofeidian,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1019,Mountain-zigzag mixed,Mountain-zigzag mixed,Linfen One; Lvliang,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1021,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Gujiao,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1030,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Linfen Two; Caofeidian,10,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1031,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1032,Micro-wave,Micro-wave,Gujiao; Lvliang,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1035,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1036,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Linfen One; Lvliang; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1051,Smooth sloping,Smooth sloping,Gujiao; Linfen One; Jiexiu; Lvliang,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1052,Smooth sloping,Smooth sloping,Wuhai; Gujiao; Linfen One; Jiexiu; Lvliang,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1063,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1064,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1080,Zigzag,Zigzag,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1089,Mountain,Mountain,Wuhai; Linfen One,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1090,Mountain,Mountain,Wuhai; Linfen One,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1105,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Linfen One; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1106,Micro-wave,Micro-wave,Xiaoyi; Jining; Linfen One; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1108,Mountain,Mountain,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Linfen Two; Caofeidian,9,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1115,Zigzag,Zigzag,Jining; Jiexiu; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1116,Zigzag,Zigzag,Jining; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1117,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Xiaoyi; Wuhai; Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,8,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1145,Waveform,Waveform,Xiaoyi; Wuhai; Gujiao; Jiexiu; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1146,Waveform,Waveform,Xiaoyi; Jining; Gujiao; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1153,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1154,Zigzag,Zigzag,Rizhao; Xiaoyi; Wuhai; Jining; Lvliang,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1164,Zigzag,Zigzag,Rizhao; Jining; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1169,Mountain-zigzag mixed,Mountain-zigzag mixed,Linfen One; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1205,Micro-wave,Micro-wave,Linfen One; Lvliang; Linfen Two,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1206,Micro-wave,Micro-wave,Wuhai; Linfen One; Jiexiu; Lvliang; Linfen Two,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1209,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1210,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Caofeidian,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1213,Micro-wave,Micro-wave,Linfen One; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1214,Micro-wave,Micro-wave,Rizhao; Linfen One,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1217,Zigzag,Zigzag,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1237,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1249,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Jiexiu; Caofeidian,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1250,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Jiexiu; Caofeidian,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1260,Zigzag,Zigzag,Wuhai; Gujiao; Linfen One; Jiexiu; Linfen Two,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1279,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Linfen One; Jiexiu,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1287,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1289,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Jining; Linfen One; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1291,Waveform,Waveform,Wuhai; Gujiao; Lvliang; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1299,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining; Linfen One; Jiexiu,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1300,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining; Linfen One,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1305,Micro-wave,Micro-wave,Jiexiu; Lvliang; Linfen Two; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1306,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1309,Micro-wave,Micro-wave,Xiaoyi; Jining,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1310,Micro-wave,Micro-wave,Xiaoyi; Jining,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1319,Smooth sloping,Smooth sloping,Rizhao; Gujiao; Linfen One; Jiexiu,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1321,Waveform,Waveform,Xiaoyi; Jining; Linfen One,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1322,Micro-wave,Micro-wave,Wuhai; Lvliang; Linfen Two; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1324,Mountain-zigzag mixed,Mountain-zigzag mixed,Xiaoyi; Wuhai; Jining; Gujiao; Lvliang,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1327,Zigzag,Zigzag,Jining; Lvliang,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1328,Zigzag,Zigzag,Jining; Lvliang,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1336,Mountain,Mountain,Lvliang,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1337,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1338,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1339,Zigzag,Zigzag,Rizhao; Xiaoyi; Wuhai; Jining; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1340,Zigzag,Zigzag,Rizhao; Xiaoyi; Wuhai; Jining; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1349,Micro-wave,Micro-wave,Jining; Linfen One,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1350,Micro-wave,Micro-wave,Jining; Linfen One,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1363,Mountain,Mountain,Caofeidian,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1364,Mountain,Mountain,Caofeidian,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1383,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1384,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1385,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1386,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1389,Waveform,Waveform,Wuhai; Linfen One; Jiexiu; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1390,Waveform,Waveform,Jiexiu; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1393,Mountain,Mountain,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1394,Mountain,Mountain,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1407,Invalid,Invalid,Rizhao; Xiaoyi; Gujiao; Linfen One; Jiexiu,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1411,Zigzag,Zigzag,Linfen One; Lvliang,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1412,Zigzag,Zigzag,Xiaoyi; Gujiao; Linfen One; Jiexiu; Linfen Two,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1431,Micro-wave,Micro-wave,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1432,Micro-wave,Micro-wave,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1446,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1471,Mountain-zigzag mixed,Mountain-zigzag mixed,Lvliang,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1475,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1479,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1480,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1482,Micro-wave,Micro-wave,Rizhao; Xiaoyi,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1489,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1490,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1497,Smooth sloping,Smooth sloping,Rizhao; Jining,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1527,Smooth sloping,Smooth sloping,Linfen One; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1528,Smooth sloping,Smooth sloping,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1565,Zigzag,Zigzag,Jining; Lvliang,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1566,Zigzag,Zigzag,Jining; Lvliang,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1567,Mountain-zigzag mixed,Mountain-zigzag mixed,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1568,Mountain-zigzag mixed,Mountain-zigzag mixed,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1577,Waveform,Waveform,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1585,Mountain,Mountain,Linfen One; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1586,Mountain,Mountain,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1603,Micro-wave,Micro-wave,Wuhai; Jining,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1604,Micro-wave,Micro-wave,Wuhai; Jining,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1631,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1661,Zigzag,Zigzag,Wuhai; Jiexiu; Linfen Two,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1662,Zigzag,Zigzag,Wuhai,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1663,Smooth sloping,Smooth sloping,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1664,Smooth sloping,Smooth sloping,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1701,Micro-wave,Micro-wave,Wuhai; Jining; Linfen One; Jiexiu,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1702,Micro-wave,Micro-wave,Wuhai; Jining; Linfen One; Lvliang,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1707,Smooth sloping,Smooth sloping,Linfen Two,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1708,Smooth sloping,Smooth sloping,Linfen Two,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1728,Mountain,Mountain,Wuhai,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1730,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1749,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1750,Waveform,Waveform,Rizhao; Xiaoyi; Jining,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1761,Smooth sloping,Smooth sloping,Jining; Gujiao; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1766,Mountain,Mountain,Gujiao; Linfen One; Jiexiu; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1771,Mountain,Mountain,Xiaoyi; Wuhai; Jining; Gujiao; Lvliang; Linfen Two,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1777,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1783,Invalid,Invalid,Rizhao; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1784,Invalid,Invalid,Rizhao; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1801,Mountain,Mountain,Rizhao; Wuhai; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1802,Mountain,Mountain,Rizhao; Wuhai; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1807,Waveform,Waveform,Rizhao; Linfen One,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1808,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1810,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Linfen Two; Caofeidian,10,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1819,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1820,Waveform,Waveform,Wuhai; Jiexiu; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1822,Zigzag,Zigzag,Jining; Lvliang; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1833,Mountain,Mountain,Xiaoyi; Wuhai; Linfen One; Jiexiu; Linfen Two,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1837,Zigzag,Zigzag,Jining; Gujiao; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1845,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Caofeidian,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1846,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Caofeidian,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1867,Mountain,Mountain,Gujiao; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1868,Mountain,Mountain,Gujiao; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1883,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1884,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1885,Zigzag,Zigzag,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1886,Zigzag,Zigzag,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1907,Micro-wave,Micro-wave,Rizhao; Jining; Gujiao,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1908,Micro-wave,Micro-wave,Rizhao; Jining; Gujiao,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1927,Waveform,Waveform,Rizhao; Xiaoyi; Wuhai; Jining; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1928,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1945,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,9,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1946,Smooth descending,Smooth descending,Rizhao; Wuhai; Jining; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1959,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1960,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1965,Zigzag-mountain mixed,Zigzag-mountain mixed,Rizhao; Jining; Gujiao; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1966,Mountain-zigzag mixed,Mountain-zigzag mixed,Xiaoyi; Jining; Linfen One; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1979,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1980,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1981,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Caofeidian,8,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1991,Zigzag,Zigzag,Lvliang; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1992,Zigzag,Zigzag,Lvliang; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1993,Mountain,Mountain,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+1994,Mountain,Mountain,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2009,Waveform,Waveform,Xiaoyi; Jining,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2010,Waveform,Waveform,Rizhao; Xiaoyi; Jining,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2035,Mountain,Mountain,Wuhai; Gujiao; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2036,Mountain,Mountain,Wuhai; Gujiao,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2059,Zigzag-mountain mixed,Zigzag-mountain mixed,Rizhao; Jining; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2060,Zigzag,Zigzag,Xiaoyi,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2128,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Jiexiu; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2133,Mountain,Mountain,Linfen One; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2134,Mountain,Mountain,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2141,Zigzag,Zigzag,Caofeidian,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2142,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2158,Mountain,Mountain,Xiaoyi; Wuhai; Gujiao; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2181,Micro-wave,Micro-wave,Rizhao; Jining; Gujiao,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2182,Micro-wave,Micro-wave,Gujiao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2183,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Caofeidian,8,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2184,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Caofeidian,8,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2187,Mountain,Mountain,Xiaoyi; Wuhai; Gujiao; Jiexiu; Linfen Two,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2188,Mountain,Mountain,Xiaoyi; Wuhai; Gujiao; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2207,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Jining,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2208,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Jining; Linfen One,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2229,Micro-wave,Micro-wave,Linfen One; Lvliang; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2251,Smooth sloping,Smooth sloping,Linfen One; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2252,Smooth sloping,Smooth sloping,Linfen One; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2263,Waveform,Waveform,Rizhao; Jining; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2264,Waveform,Waveform,Rizhao; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2269,Micro-wave,Micro-wave,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2270,Micro-wave,Micro-wave,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2285,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2286,Micro-wave,Micro-wave,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2299,Smooth descending,Smooth descending,Rizhao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2300,Smooth descending,Smooth descending,Rizhao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2311,Smooth sloping,Smooth sloping,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2330,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Linfen One; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2341,Mountain,Mountain,Xiaoyi; Linfen One; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2342,Mountain,Mountain,Xiaoyi; Linfen One; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2379,Mountain,Mountain,Wuhai; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2380,Mountain,Mountain,Wuhai; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2399,Zigzag-mountain mixed,Zigzag-mountain mixed,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2400,Waveform,Waveform,Wuhai; Jiexiu; Lvliang; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2401,Micro-wave,Micro-wave,Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2402,Micro-wave,Micro-wave,Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2412,Zigzag,Zigzag,Rizhao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2451,Zigzag,Zigzag,Xiaoyi; Jining; Linfen One; Jiexiu; Lvliang; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2452,Zigzag,Zigzag,Xiaoyi; Jining; Linfen One; Jiexiu; Lvliang; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2453,Mountain,Mountain,Rizhao; Jining; Jiexiu; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2454,Mountain,Mountain,Rizhao; Jining; Jiexiu; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2463,Zigzag,Zigzag,Rizhao; Jining; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2464,Zigzag,Zigzag,Rizhao; Jining; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2487,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Gujiao; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2488,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2497,Micro-wave,Micro-wave,Rizhao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2498,Zigzag,Zigzag,Caofeidian,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2535,Mountain,Mountain,Caofeidian,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2536,Mountain,Mountain,Xiaoyi; Gujiao; Linfen Two; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2559,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Linfen Two; Caofeidian,10,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2573,Zigzag,Zigzag,Linfen One; Linfen Two,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2575,Mountain,Mountain,Wuhai; Linfen One; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2576,Mountain,Mountain,Wuhai; Linfen One; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2581,Micro-wave,Micro-wave,Rizhao; Jining; Gujiao; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2582,Micro-wave,Micro-wave,Rizhao; Jining; Gujiao; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2585,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2614,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Gujiao; Lvliang,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2621,Mountain,Mountain,Rizhao; Xiaoyi; Jining; Linfen One; Jiexiu; Linfen Two; Caofeidian,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2622,Mountain,Mountain,Rizhao; Xiaoyi; Jining; Linfen One; Jiexiu; Linfen Two; Caofeidian,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2659,Micro-wave,Micro-wave,Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Linfen Two; Caofeidian,9,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2661,Mountain,Mountain,Gujiao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2662,Mountain,Mountain,Gujiao; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2673,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2674,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2675,Waveform,Waveform,Rizhao; Gujiao; Linfen One; Jiexiu,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2676,Waveform,Waveform,Rizhao; Gujiao; Linfen One; Jiexiu,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2699,Mountain,Mountain,Wuhai,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2726,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2735,Smooth sloping,Smooth sloping,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2736,Smooth sloping,Smooth sloping,Caofeidian,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2761,Zigzag,Zigzag,Jining; Lvliang,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2800,Zigzag,Zigzag,Gujiao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2825,Micro-wave,Micro-wave,Jining; Gujiao,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2826,Micro-wave,Micro-wave,Jining; Gujiao; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2880,Zigzag,Zigzag,Xiaoyi; Jining; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2903,Invalid,Invalid,Rizhao; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2904,Invalid,Invalid,Rizhao; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2913,Zigzag,Zigzag,Jining; Linfen One; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2914,Zigzag,Zigzag,Jining; Linfen One; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2929,Micro-wave,Micro-wave,Jiexiu; Lvliang,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2952,Mountain,Mountain,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2985,Zigzag,Zigzag,Xiaoyi; Jining; Linfen One; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2986,Zigzag,Zigzag,Xiaoyi; Jining; Linfen One; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2993,Invalid,Invalid,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+2994,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Gujiao,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3045,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3046,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Linfen One; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3107,Mountain,Mountain,Rizhao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3108,Mountain,Mountain,Rizhao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3111,Zigzag,Zigzag,Jining; Lvliang; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3112,Zigzag,Zigzag,Jining; Lvliang; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3131,Waveform,Waveform,Rizhao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3132,Waveform,Waveform,Rizhao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3161,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3162,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3167,Mountain,Mountain,Xiaoyi; Linfen One; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3168,Zigzag-mountain mixed,Zigzag-mountain mixed,Caofeidian,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3182,Mountain,Mountain,Jining; Gujiao; Linfen One,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3185,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Jiexiu,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3186,Micro-wave,Micro-wave,Wuhai; Gujiao; Jiexiu; Lvliang; Linfen Two; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3191,Mountain-zigzag mixed,Mountain-zigzag mixed,Jining; Linfen One,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3199,Mountain,Mountain,Wuhai,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3200,Mountain,Mountain,Wuhai; Gujiao,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3227,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3239,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3240,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Gujiao; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3245,Waveform,Waveform,Wuhai; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3246,Zigzag,Zigzag,Xiaoyi; Wuhai; Jining; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3261,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3262,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3276,Mountain-zigzag mixed,Mountain-zigzag mixed,Xiaoyi; Jining; Gujiao; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3289,Micro-wave,Micro-wave,Rizhao; Jining,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3290,Micro-wave,Micro-wave,Rizhao; Jining; Lvliang,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3355,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Linfen Two,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3356,Smooth sloping,Smooth sloping,Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3360,Waveform,Waveform,Rizhao; Xiaoyi; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3379,Micro-wave,Micro-wave,Xiaoyi; Jining; Gujiao; Linfen One,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3380,Micro-wave,Micro-wave,Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3423,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Gujiao; Linfen One,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3424,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3431,Waveform,Waveform,Wuhai; Jiexiu; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3432,Waveform,Waveform,Wuhai; Jiexiu; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3437,Smooth sloping,Smooth sloping,Xiaoyi; Gujiao; Linfen One; Jiexiu,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3438,Smooth sloping,Smooth sloping,Xiaoyi; Gujiao; Linfen One; Jiexiu,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3444,Waveform,Waveform,Rizhao; Wuhai; Linfen One; Jiexiu; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3447,Smooth descending,Smooth descending,Rizhao; Jining,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3448,Smooth descending,Smooth descending,Rizhao; Jining,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3449,Zigzag,Zigzag,Jining; Lvliang,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3450,Zigzag,Zigzag,Jining; Lvliang,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3485,Smooth sloping,Smooth sloping,Linfen One; Jiexiu; Lvliang; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3507,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3527,Waveform,Waveform,Xiaoyi; Gujiao; Linfen One; Jiexiu,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3528,Waveform,Waveform,Gujiao; Linfen One; Jiexiu; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3532,Micro-wave,Micro-wave,Rizhao; Wuhai; Jining; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3542,Waveform,Waveform,Rizhao; Wuhai; Jining; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3566,Mountain,Mountain,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3569,Zigzag,Zigzag,Caofeidian,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3570,Zigzag,Zigzag,Caofeidian,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3582,Zigzag,Zigzag,Gujiao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3589,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3590,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3602,Mountain-zigzag mixed,Mountain-zigzag mixed,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Lvliang,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3613,Waveform,Waveform,Wuhai; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3625,Zigzag,Zigzag,Caofeidian,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3631,Mountain,Mountain,Xiaoyi; Wuhai; Gujiao; Jiexiu; Linfen Two,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3632,Mountain,Mountain,Xiaoyi; Wuhai; Gujiao; Jiexiu; Linfen Two,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3640,Zigzag,Zigzag,Linfen Two,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3677,Waveform,Waveform,Wuhai; Gujiao; Jiexiu; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3678,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Linfen Two; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3683,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3684,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3697,Waveform,Waveform,Wuhai; Linfen One; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3701,Mountain,Mountain,Rizhao; Jining,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3702,Mountain,Mountain,Rizhao; Jining,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3715,Waveform,Waveform,Rizhao; Linfen One; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3716,Zigzag,Zigzag,Xiaoyi; Jining; Gujiao; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3721,Mountain,Mountain,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3722,Zigzag-mountain mixed,Zigzag-mountain mixed,Rizhao; Xiaoyi; Jining; Gujiao; Linfen One; Lvliang; Caofeidian,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3732,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3733,Smooth sloping,Smooth sloping,Xiaoyi; Linfen One; Jiexiu; Lvliang,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3734,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Linfen Two; Caofeidian,10,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3779,Zigzag,Zigzag,Xiaoyi; Jining; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3780,Zigzag,Zigzag,Xiaoyi; Jining; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3817,Waveform,Waveform,Xiaoyi; Jining; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3818,Waveform,Waveform,Xiaoyi; Jining; Gujiao; Jiexiu; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3825,Mountain,Mountain,Rizhao; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3826,Mountain,Mountain,Rizhao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3835,Waveform,Waveform,Rizhao; Wuhai; Linfen One; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3836,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3853,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3854,Zigzag,Zigzag,Xiaoyi; Jining; Lvliang; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3861,Smooth descending,Smooth descending,Rizhao; Jining,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3862,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3895,Mountain,Mountain,Rizhao; Jiexiu; Lvliang; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3896,Mountain,Mountain,Rizhao,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3899,Micro-wave,Micro-wave,Jining; Gujiao,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3900,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Linfen Two; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3905,Waveform,Waveform,Wuhai; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3906,Waveform,Waveform,Wuhai; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3913,Mountain,Mountain,Linfen One; Lvliang,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3914,Mountain,Mountain,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3925,Mountain,Mountain,Xiaoyi; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3926,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3953,Micro-wave,Micro-wave,Wuhai; Gujiao; Jiexiu; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3954,Micro-wave,Micro-wave,Wuhai; Gujiao; Jiexiu; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3973,Mountain,Mountain,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3974,Mountain,Mountain,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3983,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3984,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3987,Zigzag,Zigzag,Jining; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3988,Zigzag,Zigzag,Jining; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3989,Smooth sloping,Smooth sloping,Linfen One; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+3990,Smooth sloping,Smooth sloping,Linfen One; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4039,Smooth descending,Smooth descending,Rizhao; Jining,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4040,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4045,Mountain,Mountain,Wuhai; Gujiao; Linfen Two,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4071,Zigzag,Zigzag,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4077,Smooth descending,Smooth descending,Rizhao; Jining; Lvliang,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4078,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Linfen Two; Caofeidian,9,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4079,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4094,Zigzag,Zigzag,Linfen One; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4096,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Jining; Gujiao; Linfen One; Jiexiu; Caofeidian,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4131,Mountain,Mountain,Gujiao; Linfen One; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4148,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Linfen Two; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4172,Zigzag,Zigzag,Jining; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4187,Zigzag,Zigzag,Caofeidian,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4188,Zigzag,Zigzag,Caofeidian,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4197,Zigzag,Zigzag,Rizhao; Jining; Linfen Two; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4206,Mountain,Mountain,Jiexiu,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4227,Mountain,Mountain,Linfen One,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4233,Waveform,Waveform,Wuhai; Gujiao; Linfen One; Jiexiu; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4234,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Linfen Two; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4245,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4246,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4252,Smooth sloping,Smooth sloping,Gujiao; Linfen One; Jiexiu; Lvliang; Linfen Two,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4277,Mountain,Mountain,Xiaoyi; Linfen Two,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4278,Mountain,Mountain,Xiaoyi; Linfen One; Jiexiu; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4295,Micro-wave,Micro-wave,Wuhai; Jiexiu; Linfen Two,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4296,Micro-wave,Micro-wave,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4311,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Caofeidian,8,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4328,Mountain,Mountain,Rizhao; Xiaoyi; Wuhai; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4354,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,9,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4361,Smooth descending,Smooth descending,Rizhao; Jining; Linfen Two; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4362,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,9,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4370,Mountain,Mountain,Jining; Gujiao,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4371,Micro-wave,Micro-wave,Rizhao; Jining; Linfen One,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4372,Micro-wave,Micro-wave,Rizhao; Jining; Linfen One,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4387,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang,8,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4388,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang,8,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4391,Waveform,Waveform,Xiaoyi,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4392,Waveform,Waveform,Xiaoyi; Jiexiu,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4395,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4396,Zigzag,Zigzag,Jining,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4397,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,9,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4398,Micro-wave,Micro-wave,Rizhao; Xiaoyi; Wuhai; Jining; Gujiao; Linfen One; Jiexiu; Lvliang; Caofeidian,9,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4401,Smooth descending,Smooth descending,Rizhao; Jining; Linfen Two; Caofeidian,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4419,Mountain,Mountain,Rizhao; Xiaoyi; Wuhai; Gujiao; Linfen One; Jiexiu; Linfen Two,7,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4420,Smooth sloping,Smooth sloping,Xiaoyi; Linfen One; Jiexiu; Lvliang; Linfen Two; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4421,Micro-wave,Micro-wave,Jiexiu; Lvliang; Linfen Two,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4422,Waveform,Waveform,Rizhao; Xiaoyi; Jining; Gujiao; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4426,Waveform,Waveform,Jining; Jiexiu; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4427,Waveform,Waveform,Wuhai; Gujiao; Jiexiu,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4447,Zigzag,Zigzag,Rizhao; Xiaoyi; Wuhai; Jining; Jiexiu; Linfen Two,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4465,Zigzag,Zigzag,Rizhao; Xiaoyi; Jining; Lvliang; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4466,Waveform,Waveform,Wuhai; Gujiao; Linfen One; Jiexiu,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4469,Mountain,Mountain,Xiaoyi; Jiexiu; Lvliang; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4470,Mountain,Mountain,Xiaoyi; Jiexiu; Lvliang; Linfen Two,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4483,Smooth descending,Smooth descending,Rizhao; Xiaoyi; Jining; Linfen Two; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4484,Smooth descending,Smooth descending,Rizhao; Xiaoyi; Jining; Linfen Two; Caofeidian,5,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4493,Zigzag,Zigzag,Jining; Lvliang; Caofeidian,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4494,Zigzag,Zigzag,Rizhao; Jining; Linfen One; Lvliang; Linfen Two; Caofeidian,6,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4517,Zigzag,Zigzag,Caofeidian,1,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4518,Zigzag,Zigzag,Jiexiu; Caofeidian,2,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4519,Zigzag,Zigzag,Rizhao; Jining; Jiexiu; Lvliang,4,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+4520,Zigzag,Zigzag,Rizhao; Jining; Lvliang,3,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42

@@ -1,0 +1,29 @@
+model,reference_baseline,b01,b10,chi2,p,reporting_basis
+CoalCurve-ST,CoalCurve-ST,0,0,0.0,1.0,Original native E2 result
+xgboost,CoalCurve-ST,36,31,0.23880597014925373,0.6250698391291288,Original native E2 result
+resnet1d,CoalCurve-ST,63,28,12.703296703296703,0.0003650115072545439,Original native E2 result
+patchtst,CoalCurve-ST,55,26,9.679012345679013,0.001863847935029948,Original native E2 result
+inceptiontime,CoalCurve-ST,116,29,51.00689655172414,9.204201135196206e-13,Original native E2 result
+vit,CoalCurve-ST,90,25,35.61739130434783,2.4013408715309217e-09,Original native E2 result
+fcn,CoalCurve-ST,133,27,68.90625,1.0325706971318954e-16,Original native E2 result
+svm,CoalCurve-ST,198,31,120.33187772925764,5.3515231310106805e-28,Original native E2 result
+timesnet,CoalCurve-ST,153,23,94.55113636363636,2.3884195675328607e-22,Original native E2 result
+random_forest,CoalCurve-ST,59,28,10.344827586206897,0.001298379934256646,Original native E2 result
+dtw_1nn,CoalCurve-ST,150,28,82.25280898876404,1.1974731212142266e-19,Original native E2 result
+multirocket_hydra,CoalCurve-ST,227,22,167.13253012048193,3.1295438654105773e-38,Original native E2 result
+minirocket,CoalCurve-ST,322,22,259.88662790697674,1.8164714249223148e-58,Original native E2 result
+rule_based,CoalCurve-ST,693,10,661.6273115220483,6.613542862320367e-146,Original native E2 result
+rule_based,CoalCurve-ST  ,688,11,653.7567954220315,3.404754398815607e-144,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+random_forest,CoalCurve-ST  ,58,33,6.329670329670329,0.011873438666086669,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+svm,CoalCurve-ST  ,197,36,109.87124463519314,1.0456679420409126e-25,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+xgboost,CoalCurve-ST  ,39,40,0.0,1.0,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+minirocket,CoalCurve-ST  ,322,28,245.28285714285715,2.7724127615337558e-55,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+multirocket_hydra,CoalCurve-ST  ,232,33,147.93962264150943,4.890230543725919e-34,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+fcn,CoalCurve-ST  ,135,35,57.65294117647059,3.1269505013134064e-14,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+resnet1d,CoalCurve-ST  ,65,36,7.762376237623762,0.005334573169974544,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+inceptiontime,CoalCurve-ST  ,119,38,40.76433121019108,1.717393285015332e-10,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+dtw_1nn,CoalCurve-ST  ,153,37,69.60526315789474,7.244333597161716e-17,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+vit,CoalCurve-ST  ,93,34,26.488188976377952,2.651543461118966e-07,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+timesnet,CoalCurve-ST  ,158,34,78.796875,6.883586953505985e-19,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+patchtst,CoalCurve-ST  ,52,29,5.9753086419753085,0.014507542249735656,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,CoalCurve-ST  ,0,0,0.0,1.0,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42

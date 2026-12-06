@@ -1,0 +1,23 @@
+nohup: ignoring input
+[Mon Oct 12 23:37:19 CST 2026] Starting model: rule_based
+Loading the official train/test split
+Usable curves: 3769 train, 800 test; device: cuda
+Running model: rule_based
+  seed 42: test macro-F1 0.0121
+  seed 43: test macro-F1 0.0121
+  seed 44: test macro-F1 0.0121
+  seed 45: test macro-F1 0.0121
+  seed 46: test macro-F1 0.0121
+E2 results written to /root/coal/experiment/e2_output
+Best model by mean test macro-F1: xgboost (0.8090)
+[Mon Oct 12 23:37:26 CST 2026] Finished model: rule_based
+[Mon Oct 12 23:37:26 CST 2026] Starting model: dtw_1nn
+Loading the official train/test split
+Usable curves: 3769 train, 800 test; device: cuda
+Running model: dtw_1nn
+/root/miniconda3/lib/python3.10/site-packages/sklearn/metrics/_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  seed 42: test macro-F1 0.5729
+/root/miniconda3/lib/python3.10/site-packages/sklearn/metrics/_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  seed 43: test macro-F1 0.5729

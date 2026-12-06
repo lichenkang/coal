@@ -1,0 +1,2 @@
+n_test_rows,n_unique_groups,delta_macro_f1_coalcurve_minus_xgboost,ci95_low,ci95_high,n_bootstrap,bootstrap_seed
+800,380,0.017138549537809133,-0.03484718446419775,0.06813008833617304,2000,2026

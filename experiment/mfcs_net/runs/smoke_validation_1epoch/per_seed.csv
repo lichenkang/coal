@@ -1,0 +1,2 @@
+seed,best_epoch,validation_macro_f1,n_inner_train,n_validation
+42,1,0.3530612449863875,3120,649

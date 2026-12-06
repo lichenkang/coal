@@ -1,0 +1,10 @@
+true_class,predicted_Zigzag,predicted_Mountain,predicted_Mountain-zigzag mixed,predicted_Smooth descending,predicted_Micro-wave,predicted_Waveform,predicted_Smooth sloping,predicted_Zigzag-mountain mixed,predicted_Invalid
+Zigzag,257,3,4,0,0,9,0,0,0
+Mountain,2,159,10,0,0,1,0,1,0
+Mountain-zigzag mixed,6,9,20,0,0,2,0,0,0
+Smooth descending,0,0,0,20,4,0,0,0,0
+Micro-wave,0,0,0,6,112,0,8,0,0
+Waveform,6,2,0,0,3,87,0,0,1
+Smooth sloping,0,0,0,0,3,0,40,0,0
+Zigzag-mountain mixed,1,5,1,0,0,0,0,2,0
+Invalid,3,0,0,0,1,0,0,0,12

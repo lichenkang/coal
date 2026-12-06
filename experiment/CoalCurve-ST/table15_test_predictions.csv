@@ -1,0 +1,415 @@
+row_id,true_label,tree_prediction,sequence_prediction,ensemble_prediction
+15,Mountain,Mountain,Mountain,Mountain
+16,Mountain,Mountain,Mountain,Mountain
+29,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+43,Zigzag,Zigzag,Zigzag,Zigzag
+63,Waveform,Micro-wave,Waveform,Waveform
+64,Waveform,Waveform,Micro-wave,Micro-wave
+83,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+84,Waveform,Waveform,Waveform,Waveform
+97,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+98,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+109,Mountain,Mountain-zigzag mixed,Mountain,Mountain
+110,Mountain,Mountain-zigzag mixed,Mountain,Mountain
+124,Waveform,Waveform,Waveform,Waveform
+167,Zigzag,Zigzag,Zigzag,Zigzag
+168,Zigzag,Zigzag,Zigzag,Zigzag
+203,Waveform,Waveform,Waveform,Waveform
+204,Zigzag,Waveform,Zigzag,Zigzag
+263,Zigzag,Zigzag,Zigzag,Zigzag
+264,Zigzag,Zigzag,Zigzag,Zigzag
+293,Mountain,Mountain,Mountain,Mountain
+294,Mountain,Mountain,Mountain,Mountain
+315,Zigzag,Zigzag,Zigzag,Zigzag
+316,Zigzag,Zigzag,Zigzag,Zigzag
+318,Zigzag,Zigzag,Zigzag,Zigzag
+327,Mountain,Mountain,Mountain,Mountain
+328,Mountain,Mountain,Mountain,Mountain
+336,Zigzag,Zigzag,Zigzag,Zigzag
+357,Zigzag,Zigzag,Zigzag,Zigzag
+358,Zigzag,Zigzag,Zigzag,Zigzag
+368,Zigzag,Zigzag,Zigzag,Zigzag
+400,Zigzag,Zigzag,Zigzag,Zigzag
+402,Zigzag,Zigzag,Zigzag,Zigzag
+403,Zigzag,Zigzag,Zigzag,Zigzag
+404,Mountain,Mountain,Mountain,Mountain
+423,Micro-wave,Micro-wave,Smooth descending,Smooth descending
+429,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+435,Zigzag,Mountain,Mountain,Mountain
+436,Mountain,Mountain,Mountain,Mountain
+442,Mountain,Mountain,Mountain,Mountain
+491,Waveform,Waveform,Waveform,Waveform
+492,Waveform,Waveform,Waveform,Waveform
+495,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+523,Smooth descending,Micro-wave,Micro-wave,Micro-wave
+537,Zigzag,Waveform,Waveform,Waveform
+538,Waveform,Waveform,Zigzag,Zigzag
+571,Zigzag,Zigzag,Mountain-zigzag mixed,Mountain-zigzag mixed
+572,Zigzag,Zigzag,Zigzag,Zigzag
+589,Mountain,Mountain,Mountain,Mountain
+591,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+592,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+601,Mountain,Mountain,Mountain,Mountain
+602,Mountain,Mountain,Mountain,Mountain
+613,Zigzag,Zigzag,Zigzag,Zigzag
+642,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+661,Mountain,Mountain,Mountain,Mountain
+662,Mountain,Mountain,Mountain,Mountain
+701,Mountain-zigzag mixed,Mountain,Mountain-zigzag mixed,Mountain-zigzag mixed
+721,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+722,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+727,Zigzag,Zigzag,Zigzag,Zigzag
+737,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+738,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+742,Mountain-zigzag mixed,Zigzag,Mountain-zigzag mixed,Mountain-zigzag mixed
+769,Mountain,Mountain,Mountain,Mountain
+770,Mountain,Mountain,Mountain,Mountain
+776,Zigzag,Zigzag,Zigzag,Zigzag
+800,Mountain,Mountain,Mountain,Mountain
+833,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+859,Waveform,Waveform,Waveform,Waveform
+860,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+883,Waveform,Waveform,Zigzag,Zigzag
+891,Waveform,Waveform,Waveform,Waveform
+892,Waveform,Waveform,Waveform,Waveform
+903,Mountain,Mountain,Mountain,Mountain
+904,Mountain,Mountain,Mountain,Mountain
+909,Mountain,Mountain,Mountain,Mountain
+913,Zigzag,Zigzag,Zigzag,Zigzag
+914,Zigzag,Zigzag,Zigzag,Zigzag
+932,Zigzag,Zigzag,Zigzag,Zigzag
+935,Zigzag,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed
+936,Zigzag,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed
+953,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+954,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+970,Zigzag,Zigzag,Zigzag,Zigzag
+1010,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+1019,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed
+1021,Waveform,Waveform,Waveform,Waveform
+1030,Micro-wave,Micro-wave,Smooth descending,Smooth descending
+1052,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+1063,Zigzag,Zigzag,Zigzag,Zigzag
+1064,Zigzag,Zigzag,Zigzag,Zigzag
+1080,Zigzag,Zigzag,Zigzag,Zigzag
+1089,Mountain,Mountain,Mountain,Mountain
+1090,Mountain,Mountain,Mountain,Mountain
+1115,Zigzag,Zigzag,Zigzag,Zigzag
+1116,Zigzag,Zigzag,Zigzag,Zigzag
+1118,Zigzag,Zigzag,Zigzag,Zigzag
+1146,Waveform,Waveform,Waveform,Waveform
+1163,Zigzag,Zigzag,Zigzag,Zigzag
+1164,Zigzag,Mountain-zigzag mixed,Zigzag,Zigzag
+1169,Mountain-zigzag mixed,Zigzag,Mountain-zigzag mixed,Mountain-zigzag mixed
+1170,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed
+1213,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+1249,Micro-wave,Smooth sloping,Micro-wave,Micro-wave
+1250,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+1259,Zigzag,Zigzag,Mountain-zigzag mixed,Mountain-zigzag mixed
+1275,Smooth descending,Smooth descending,Smooth descending,Smooth descending
+1276,Smooth descending,Smooth descending,Smooth descending,Smooth descending
+1279,Waveform,Waveform,Zigzag,Zigzag
+1280,Waveform,Micro-wave,Waveform,Waveform
+1287,Zigzag,Zigzag,Zigzag,Zigzag
+1288,Zigzag,Zigzag,Zigzag,Zigzag
+1291,Waveform,Waveform,Waveform,Waveform
+1292,Waveform,Zigzag,Zigzag,Zigzag
+1299,Waveform,Micro-wave,Micro-wave,Micro-wave
+1300,Waveform,Waveform,Waveform,Waveform
+1305,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+1306,Waveform,Waveform,Waveform,Waveform
+1309,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+1310,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+1319,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+1320,Smooth sloping,Micro-wave,Smooth sloping,Smooth sloping
+1321,Waveform,Waveform,Waveform,Waveform
+1323,Mountain-zigzag mixed,Zigzag,Zigzag,Zigzag
+1324,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed
+1328,Zigzag,Zigzag,Zigzag,Zigzag
+1337,Mountain,Mountain,Mountain,Mountain
+1338,Mountain,Mountain,Mountain,Mountain
+1339,Zigzag,Zigzag,Zigzag,Zigzag
+1349,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+1357,Zigzag,Zigzag,Zigzag,Zigzag
+1359,Mountain,Mountain,Mountain,Mountain
+1360,Mountain,Mountain,Mountain,Mountain
+1363,Mountain,Mountain,Mountain,Mountain
+1364,Mountain,Mountain,Mountain,Mountain
+1393,Mountain,Mountain,Mountain,Mountain
+1394,Mountain,Mountain,Mountain,Mountain
+1431,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+1432,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+1451,Mountain,Mountain,Mountain,Mountain
+1476,Invalid,Zigzag,Zigzag,Zigzag
+1480,Waveform,Waveform,Waveform,Waveform
+1481,Smooth sloping,Smooth sloping,Micro-wave,Micro-wave
+1489,Zigzag,Zigzag,Zigzag,Zigzag
+1497,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+1503,Mountain,Mountain,Mountain,Mountain
+1504,Mountain,Mountain,Mountain,Mountain
+1565,Zigzag,Zigzag,Zigzag,Zigzag
+1566,Zigzag,Zigzag,Zigzag,Zigzag
+1567,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed
+1568,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain,Mountain
+1577,Waveform,Waveform,Waveform,Waveform
+1578,Waveform,Waveform,Waveform,Waveform
+1587,Zigzag,Zigzag,Zigzag,Zigzag
+1588,Zigzag,Zigzag,Zigzag,Zigzag
+1631,Zigzag,Zigzag,Waveform,Waveform
+1659,Zigzag,Zigzag,Zigzag,Zigzag
+1660,Zigzag,Zigzag,Zigzag,Zigzag
+1662,Zigzag,Zigzag,Zigzag,Zigzag
+1663,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+1664,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+1707,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+1708,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+1727,Mountain,Mountain,Mountain,Mountain
+1733,Zigzag,Zigzag,Zigzag,Zigzag
+1749,Waveform,Waveform,Waveform,Waveform
+1750,Waveform,Waveform,Waveform,Waveform
+1757,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+1758,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+1771,Mountain,Mountain,Mountain,Mountain
+1778,Zigzag,Zigzag,Waveform,Waveform
+1801,Mountain,Mountain,Mountain,Mountain
+1807,Waveform,Waveform,Waveform,Waveform
+1809,Smooth descending,Smooth descending,Micro-wave,Micro-wave
+1810,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+1819,Waveform,Waveform,Waveform,Waveform
+1820,Waveform,Waveform,Waveform,Waveform
+1821,Zigzag,Waveform,Waveform,Waveform
+1834,Mountain,Mountain,Mountain,Mountain
+1841,Waveform,Mountain,Waveform,Waveform
+1842,Waveform,Waveform,Waveform,Waveform
+1867,Mountain,Mountain,Mountain,Mountain
+1879,Mountain,Mountain,Mountain,Mountain
+1883,Mountain,Mountain,Mountain,Mountain
+1885,Zigzag,Zigzag,Zigzag,Zigzag
+1886,Zigzag,Zigzag,Zigzag,Zigzag
+1907,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+1908,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+1927,Waveform,Waveform,Waveform,Waveform
+1928,Waveform,Waveform,Waveform,Waveform
+1946,Smooth descending,Smooth descending,Smooth descending,Smooth descending
+1959,Zigzag,Zigzag,Zigzag,Zigzag
+1966,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed
+1979,Zigzag,Zigzag,Zigzag,Zigzag
+1980,Zigzag,Zigzag,Zigzag,Zigzag
+1981,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+1982,Micro-wave,Smooth descending,Smooth descending,Smooth descending
+1991,Zigzag,Zigzag,Zigzag,Zigzag
+1992,Zigzag,Zigzag,Zigzag,Zigzag
+1993,Mountain,Mountain,Mountain,Mountain
+1994,Mountain,Mountain,Mountain,Mountain
+2009,Waveform,Waveform,Waveform,Waveform
+2010,Waveform,Waveform,Micro-wave,Micro-wave
+2109,Zigzag,Zigzag,Zigzag,Zigzag
+2127,Micro-wave,Waveform,Micro-wave,Micro-wave
+2128,Waveform,Waveform,Waveform,Waveform
+2133,Mountain,Mountain,Mountain,Mountain
+2134,Mountain,Mountain,Mountain,Mountain
+2141,Zigzag,Zigzag,Zigzag,Zigzag
+2142,Zigzag,Zigzag,Zigzag,Zigzag
+2157,Mountain,Mountain,Mountain,Mountain
+2158,Mountain,Mountain,Mountain,Mountain
+2183,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+2184,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+2187,Mountain,Mountain-zigzag mixed,Mountain,Mountain
+2188,Mountain,Mountain-zigzag mixed,Mountain,Mountain
+2207,Mountain-zigzag mixed,Mountain,Mountain,Mountain
+2208,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed
+2220,Mountain,Mountain,Mountain,Mountain
+2229,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+2230,Waveform,Waveform,Micro-wave,Micro-wave
+2251,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+2263,Waveform,Waveform,Waveform,Waveform
+2264,Waveform,Waveform,Waveform,Waveform
+2269,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+2298,Zigzag,Zigzag,Zigzag,Zigzag
+2299,Smooth descending,Micro-wave,Smooth descending,Smooth descending
+2300,Smooth descending,Micro-wave,Smooth descending,Smooth descending
+2311,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+2312,Micro-wave,Smooth descending,Smooth descending,Smooth descending
+2329,Waveform,Waveform,Waveform,Waveform
+2333,Zigzag,Zigzag,Zigzag,Zigzag
+2334,Zigzag,Zigzag,Zigzag,Zigzag
+2345,Micro-wave,Micro-wave,Smooth descending,Smooth descending
+2400,Waveform,Waveform,Waveform,Waveform
+2401,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+2402,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+2451,Zigzag,Mountain-zigzag mixed,Zigzag,Zigzag
+2452,Zigzag,Mountain-zigzag mixed,Zigzag,Zigzag
+2453,Mountain,Mountain,Mountain,Mountain
+2454,Mountain,Mountain,Mountain,Mountain
+2487,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+2501,Zigzag,Zigzag,Zigzag,Zigzag
+2502,Zigzag,Zigzag,Zigzag,Zigzag
+2535,Mountain,Mountain,Mountain,Mountain
+2536,Mountain,Mountain,Mountain,Mountain
+2573,Zigzag,Zigzag,Zigzag,Zigzag
+2574,Zigzag,Zigzag,Zigzag,Zigzag
+2575,Mountain,Mountain,Mountain,Mountain
+2577,Invalid,Invalid,Invalid,Invalid
+2578,Invalid,Smooth sloping,Invalid,Invalid
+2581,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+2582,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+2599,Mountain,Mountain,Mountain,Mountain
+2600,Mountain,Mountain,Mountain,Mountain
+2622,Mountain,Mountain,Mountain,Mountain
+2672,Mountain,Mountain,Mountain,Mountain
+2673,Zigzag,Zigzag,Zigzag,Zigzag
+2674,Zigzag,Zigzag,Zigzag,Zigzag
+2675,Waveform,Waveform,Waveform,Waveform
+2676,Waveform,Waveform,Mountain,Mountain
+2725,Mountain,Mountain,Mountain,Mountain
+2726,Mountain,Mountain,Mountain,Mountain
+2761,Zigzag,Zigzag,Zigzag,Zigzag
+2762,Zigzag-mountain mixed,Mountain,Mountain,Mountain
+2775,Zigzag,Zigzag,Zigzag,Zigzag
+2776,Zigzag,Zigzag,Zigzag,Zigzag
+2800,Zigzag,Zigzag,Zigzag,Zigzag
+2825,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+2826,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+2843,Waveform,Waveform,Mountain,Waveform
+2844,Zigzag,Waveform,Waveform,Waveform
+2913,Zigzag,Zigzag,Zigzag,Zigzag
+2914,Zigzag,Mountain-zigzag mixed,Zigzag,Zigzag
+2929,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+2930,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+2947,Mountain,Mountain,Mountain,Mountain
+2948,Mountain,Mountain,Mountain,Mountain
+2952,Mountain,Mountain,Mountain,Mountain
+2985,Zigzag,Zigzag,Zigzag,Zigzag
+2986,Zigzag,Zigzag,Zigzag,Zigzag
+2994,Waveform,Waveform,Waveform,Waveform
+3045,Zigzag,Waveform,Zigzag,Zigzag
+3046,Zigzag,Zigzag,Zigzag,Zigzag
+3051,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed
+3128,Mountain,Mountain,Mountain,Mountain
+3132,Waveform,Waveform,Waveform,Waveform
+3161,Zigzag,Zigzag,Zigzag,Zigzag
+3191,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed
+3192,Mountain-zigzag mixed,Mountain,Mountain,Mountain
+3199,Mountain,Mountain,Mountain,Mountain
+3239,Zigzag,Zigzag,Zigzag,Zigzag
+3240,Waveform,Waveform,Waveform,Waveform
+3245,Waveform,Waveform,Waveform,Waveform
+3246,Zigzag,Zigzag,Zigzag,Zigzag
+3247,Zigzag,Zigzag,Zigzag,Zigzag
+3248,Zigzag,Zigzag,Zigzag,Zigzag
+3249,Mountain,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed
+3250,Mountain,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed
+3261,Zigzag,Zigzag,Zigzag,Zigzag
+3262,Zigzag,Zigzag,Zigzag,Zigzag
+3275,Zigzag,Zigzag,Zigzag,Zigzag
+3276,Mountain-zigzag mixed,Mountain,Mountain-zigzag mixed,Mountain-zigzag mixed
+3289,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+3290,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+3299,Zigzag,Zigzag,Zigzag,Zigzag
+3300,Zigzag,Zigzag,Zigzag,Zigzag
+3355,Micro-wave,Smooth sloping,Micro-wave,Micro-wave
+3356,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+3359,Waveform,Zigzag,Mountain,Mountain
+3379,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+3380,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+3424,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+3430,Mountain,Mountain,Mountain,Mountain
+3431,Waveform,Waveform,Waveform,Waveform
+3443,Zigzag,Zigzag,Zigzag,Zigzag
+3447,Smooth descending,Smooth descending,Smooth descending,Smooth descending
+3448,Smooth descending,Smooth descending,Smooth descending,Smooth descending
+3449,Zigzag,Zigzag,Zigzag,Zigzag
+3450,Zigzag,Zigzag,Zigzag,Zigzag
+3485,Smooth sloping,Micro-wave,Smooth sloping,Smooth sloping
+3486,Zigzag,Zigzag,Zigzag,Zigzag
+3507,Mountain,Mountain,Mountain,Mountain
+3532,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+3542,Waveform,Waveform,Waveform,Waveform
+3589,Zigzag,Zigzag,Zigzag,Zigzag
+3590,Zigzag,Zigzag,Zigzag,Zigzag
+3601,Zigzag,Zigzag,Zigzag,Zigzag
+3602,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed
+3613,Waveform,Waveform,Waveform,Waveform
+3614,Zigzag,Mountain-zigzag mixed,Zigzag,Zigzag
+3625,Zigzag,Zigzag,Zigzag,Zigzag
+3637,Zigzag,Zigzag,Zigzag,Zigzag
+3677,Waveform,Waveform,Waveform,Waveform
+3678,Zigzag,Waveform,Waveform,Waveform
+3683,Zigzag,Zigzag,Zigzag,Zigzag
+3684,Zigzag,Zigzag,Zigzag,Zigzag
+3687,Mountain,Mountain,Mountain,Mountain
+3688,Mountain,Mountain,Mountain,Mountain
+3697,Waveform,Waveform,Waveform,Waveform
+3698,Waveform,Waveform,Waveform,Waveform
+3700,Mountain,Mountain,Mountain,Mountain
+3701,Mountain,Mountain,Mountain,Mountain
+3702,Mountain,Mountain,Mountain,Mountain
+3715,Waveform,Waveform,Waveform,Waveform
+3716,Zigzag,Waveform,Zigzag,Zigzag
+3717,Mountain,Mountain,Mountain,Mountain
+3721,Mountain,Mountain,Mountain,Mountain
+3722,Zigzag-mountain mixed,Mountain,Mountain,Mountain
+3731,Mountain-zigzag mixed,Waveform,Waveform,Waveform
+3733,Smooth sloping,Smooth sloping,Smooth descending,Smooth descending
+3734,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+3747,Mountain,Mountain,Mountain,Mountain
+3779,Zigzag,Zigzag,Zigzag,Zigzag
+3780,Zigzag,Zigzag,Zigzag,Zigzag
+3817,Waveform,Waveform,Waveform,Waveform
+3818,Waveform,Waveform,Waveform,Waveform
+3825,Mountain,Mountain,Mountain,Mountain
+3826,Mountain,Mountain,Mountain,Mountain
+3835,Waveform,Waveform,Waveform,Waveform
+3836,Zigzag,Zigzag,Zigzag,Zigzag
+3853,Zigzag,Zigzag,Zigzag,Zigzag
+3854,Zigzag,Zigzag,Zigzag,Zigzag
+3861,Smooth descending,Smooth descending,Smooth descending,Smooth descending
+3862,Zigzag,Zigzag,Zigzag,Zigzag
+3899,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+3900,Waveform,Waveform,Waveform,Waveform
+3906,Waveform,Waveform,Waveform,Waveform
+3913,Mountain,Mountain,Mountain,Mountain
+3914,Mountain,Mountain,Mountain,Mountain
+3953,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+3954,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+3974,Mountain,Mountain,Mountain,Mountain
+3984,Mountain,Mountain,Mountain,Mountain
+3987,Zigzag,Zigzag,Zigzag,Zigzag
+4040,Zigzag,Zigzag,Zigzag,Zigzag
+4050,Zigzag,Zigzag,Zigzag,Zigzag
+4071,Zigzag,Zigzag,Mountain-zigzag mixed,Mountain-zigzag mixed
+4093,Mountain,Mountain,Mountain,Mountain
+4094,Zigzag,Zigzag,Zigzag,Zigzag
+4095,Zigzag,Zigzag,Zigzag,Zigzag
+4147,Waveform,Zigzag,Zigzag,Zigzag
+4148,Zigzag,Zigzag,Zigzag,Zigzag
+4171,Mountain,Mountain,Mountain,Mountain
+4228,Mountain,Mountain,Mountain,Mountain
+4233,Waveform,Waveform,Waveform,Waveform
+4234,Zigzag,Zigzag,Zigzag,Zigzag
+4242,Zigzag,Zigzag,Zigzag,Zigzag
+4251,Smooth sloping,Smooth sloping,Smooth sloping,Smooth sloping
+4295,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+4296,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+4311,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+4361,Smooth descending,Smooth descending,Smooth descending,Smooth descending
+4369,Mountain-zigzag mixed,Mountain,Mountain,Mountain
+4386,Zigzag,Zigzag,Zigzag,Zigzag
+4388,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+4395,Zigzag,Zigzag,Zigzag,Zigzag
+4398,Micro-wave,Micro-wave,Smooth descending,Smooth descending
+4401,Smooth descending,Smooth descending,Smooth descending,Smooth descending
+4421,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+4422,Waveform,Waveform,Waveform,Waveform
+4427,Waveform,Waveform,Waveform,Waveform
+4453,Zigzag,Waveform,Waveform,Waveform
+4465,Zigzag,Zigzag,Zigzag,Zigzag
+4466,Waveform,Waveform,Waveform,Waveform
+4469,Mountain,Mountain,Mountain,Mountain
+4470,Mountain,Mountain,Mountain,Mountain
+4483,Smooth descending,Smooth descending,Micro-wave,Micro-wave
+4484,Smooth descending,Smooth descending,Smooth descending,Smooth descending
+4517,Zigzag,Zigzag,Zigzag,Zigzag
+4552,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed,Mountain-zigzag mixed
+4554,Smooth descending,Micro-wave,Smooth descending,Smooth descending
+4571,Micro-wave,Micro-wave,Micro-wave,Micro-wave
+4572,Micro-wave,Micro-wave,Micro-wave,Micro-wave

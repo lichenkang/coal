@@ -1,0 +1,136 @@
+model,class,f1,reporting_basis
+CoalCurve-ST,Zigzag,0.9396709323583181,Original native E2 result
+CoalCurve-ST,Mountain,0.9367816091954023,Original native E2 result
+CoalCurve-ST,Mountain-zigzag mixed,0.6835443037974683,Original native E2 result
+CoalCurve-ST,Smooth descending,0.8076923076923077,Original native E2 result
+CoalCurve-ST,Micro-wave,0.8932806324110671,Original native E2 result
+CoalCurve-ST,Waveform,0.8808290155440415,Original native E2 result
+CoalCurve-ST,Smooth sloping,0.8705882352941177,Original native E2 result
+CoalCurve-ST,Zigzag-mountain mixed,0.5714285714285714,Original native E2 result
+CoalCurve-ST,Invalid,0.896551724137931,Original native E2 result
+rule_based,Zigzag,0.0,Original native E2 result
+rule_based,Mountain,0.0,Original native E2 result
+rule_based,Mountain-zigzag mixed,0.10850439882697947,Original native E2 result
+rule_based,Smooth descending,0.0,Original native E2 result
+rule_based,Micro-wave,0.0,Original native E2 result
+rule_based,Waveform,0.0,Original native E2 result
+rule_based,Smooth sloping,0.0,Original native E2 result
+rule_based,Zigzag-mountain mixed,0.0,Original native E2 result
+rule_based,Invalid,0.0,Original native E2 result
+random_forest,Zigzag,0.9206349206349206,Original native E2 result
+random_forest,Mountain,0.903954802259887,Original native E2 result
+random_forest,Mountain-zigzag mixed,0.3225806451612903,Original native E2 result
+random_forest,Smooth descending,0.6,Original native E2 result
+random_forest,Micro-wave,0.8854961832061069,Original native E2 result
+random_forest,Waveform,0.8717948717948718,Original native E2 result
+random_forest,Smooth sloping,0.8636363636363636,Original native E2 result
+random_forest,Zigzag-mountain mixed,0.0,Original native E2 result
+random_forest,Invalid,0.6086956521739131,Original native E2 result
+svm,Zigzag,0.7528344671201814,Original native E2 result
+svm,Mountain,0.7659574468085106,Original native E2 result
+svm,Mountain-zigzag mixed,0.4161073825503356,Original native E2 result
+svm,Smooth descending,0.6666666666666666,Original native E2 result
+svm,Micro-wave,0.7096774193548387,Original native E2 result
+svm,Waveform,0.6480836236933798,Original native E2 result
+svm,Smooth sloping,0.8125,Original native E2 result
+svm,Zigzag-mountain mixed,0.32432432432432434,Original native E2 result
+svm,Invalid,0.8235294117647058,Original native E2 result
+xgboost,Zigzag,0.943327239488117,Original native E2 result
+xgboost,Mountain,0.8997134670487106,Original native E2 result
+xgboost,Mountain-zigzag mixed,0.5507246376811594,Original native E2 result
+xgboost,Smooth descending,0.851063829787234,Original native E2 result
+xgboost,Micro-wave,0.924901185770751,Original native E2 result
+xgboost,Waveform,0.8743718592964824,Original native E2 result
+xgboost,Smooth sloping,0.898876404494382,Original native E2 result
+xgboost,Zigzag-mountain mixed,0.5555555555555556,Original native E2 result
+xgboost,Invalid,0.8275862068965517,Original native E2 result
+minirocket,Zigzag,0.6572769953051644,Original native E2 result
+minirocket,Mountain,0.7741935483870968,Original native E2 result
+minirocket,Mountain-zigzag mixed,0.23809523809523808,Original native E2 result
+minirocket,Smooth descending,0.3853211009174312,Original native E2 result
+minirocket,Micro-wave,0.3176470588235294,Original native E2 result
+minirocket,Waveform,0.5074626865671642,Original native E2 result
+minirocket,Smooth sloping,0.49206349206349204,Original native E2 result
+minirocket,Zigzag-mountain mixed,0.24615384615384617,Original native E2 result
+minirocket,Invalid,0.208955223880597,Original native E2 result
+multirocket_hydra,Zigzag,0.7947598253275109,Original native E2 result
+multirocket_hydra,Mountain,0.8344370860927153,Original native E2 result
+multirocket_hydra,Mountain-zigzag mixed,0.4793388429752066,Original native E2 result
+multirocket_hydra,Smooth descending,0.42424242424242425,Original native E2 result
+multirocket_hydra,Micro-wave,0.3411764705882353,Original native E2 result
+multirocket_hydra,Waveform,0.6042553191489362,Original native E2 result
+multirocket_hydra,Smooth sloping,0.5441176470588235,Original native E2 result
+multirocket_hydra,Zigzag-mountain mixed,0.3111111111111111,Original native E2 result
+multirocket_hydra,Invalid,0.7647058823529411,Original native E2 result
+fcn,Zigzag,0.9037328094302554,Original native E2 result
+fcn,Mountain,0.8924050632911392,Original native E2 result
+fcn,Mountain-zigzag mixed,0.5714285714285714,Original native E2 result
+fcn,Smooth descending,0.5194805194805194,Original native E2 result
+fcn,Micro-wave,0.4946236559139785,Original native E2 result
+fcn,Waveform,0.8110599078341014,Original native E2 result
+fcn,Smooth sloping,0.609375,Original native E2 result
+fcn,Zigzag-mountain mixed,0.5,Original native E2 result
+fcn,Invalid,0.8,Original native E2 result
+resnet1d,Zigzag,0.905511811023622,Original native E2 result
+resnet1d,Mountain,0.9333333333333333,Original native E2 result
+resnet1d,Mountain-zigzag mixed,0.6138613861386139,Original native E2 result
+resnet1d,Smooth descending,0.6666666666666666,Original native E2 result
+resnet1d,Micro-wave,0.831858407079646,Original native E2 result
+resnet1d,Waveform,0.8504672897196262,Original native E2 result
+resnet1d,Smooth sloping,0.8484848484848485,Original native E2 result
+resnet1d,Zigzag-mountain mixed,0.6923076923076923,Original native E2 result
+resnet1d,Invalid,0.8,Original native E2 result
+inceptiontime,Zigzag,0.905511811023622,Original native E2 result
+inceptiontime,Mountain,0.9022082018927445,Original native E2 result
+inceptiontime,Mountain-zigzag mixed,0.5981308411214953,Original native E2 result
+inceptiontime,Smooth descending,0.5945945945945946,Original native E2 result
+inceptiontime,Micro-wave,0.5652173913043478,Original native E2 result
+inceptiontime,Waveform,0.8392857142857143,Original native E2 result
+inceptiontime,Smooth sloping,0.625,Original native E2 result
+inceptiontime,Zigzag-mountain mixed,0.5714285714285714,Original native E2 result
+inceptiontime,Invalid,0.8,Original native E2 result
+dtw_1nn,Zigzag,0.8901098901098901,Original native E2 result
+dtw_1nn,Mountain,0.9101123595505618,Original native E2 result
+dtw_1nn,Mountain-zigzag mixed,0.4,Original native E2 result
+dtw_1nn,Smooth descending,0.3561643835616438,Original native E2 result
+dtw_1nn,Micro-wave,0.6008230452674898,Original native E2 result
+dtw_1nn,Waveform,0.6054054054054054,Original native E2 result
+dtw_1nn,Smooth sloping,0.5656565656565656,Original native E2 result
+dtw_1nn,Zigzag-mountain mixed,0.0,Original native E2 result
+dtw_1nn,Invalid,0.8275862068965517,Original native E2 result
+vit,Zigzag,0.9195402298850575,Original native E2 result
+vit,Mountain,0.8955223880597015,Original native E2 result
+vit,Mountain-zigzag mixed,0.5454545454545454,Original native E2 result
+vit,Smooth descending,0.5797101449275363,Original native E2 result
+vit,Micro-wave,0.7155963302752294,Original native E2 result
+vit,Waveform,0.8502415458937198,Original native E2 result
+vit,Smooth sloping,0.7474747474747475,Original native E2 result
+vit,Zigzag-mountain mixed,0.34782608695652173,Original native E2 result
+vit,Invalid,0.7857142857142857,Original native E2 result
+timesnet,Zigzag,0.8772635814889336,Original native E2 result
+timesnet,Mountain,0.8714733542319749,Original native E2 result
+timesnet,Mountain-zigzag mixed,0.45871559633027525,Original native E2 result
+timesnet,Smooth descending,0.4827586206896552,Original native E2 result
+timesnet,Micro-wave,0.4431818181818182,Original native E2 result
+timesnet,Waveform,0.8240740740740741,Original native E2 result
+timesnet,Smooth sloping,0.609375,Original native E2 result
+timesnet,Zigzag-mountain mixed,0.42105263157894735,Original native E2 result
+timesnet,Invalid,0.8,Original native E2 result
+patchtst,Zigzag,0.9222011385199241,Original native E2 result
+patchtst,Mountain,0.927710843373494,Original native E2 result
+patchtst,Mountain-zigzag mixed,0.6326530612244898,Original native E2 result
+patchtst,Smooth descending,0.6865671641791045,Original native E2 result
+patchtst,Micro-wave,0.8214285714285714,Original native E2 result
+patchtst,Waveform,0.8846153846153846,Original native E2 result
+patchtst,Smooth sloping,0.8131868131868132,Original native E2 result
+patchtst,Zigzag-mountain mixed,0.5,Original native E2 result
+patchtst,Invalid,0.896551724137931,Original native E2 result
+CoalCurve-ST  ,Zigzag,0.927797833935018,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Mountain,0.9394812680115274,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Mountain-zigzag mixed,0.6753246753246753,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Smooth descending,0.8076923076923077,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Micro-wave,0.8976377952755905,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Waveform,0.8324324324324325,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Smooth sloping,0.8941176470588236,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Zigzag-mountain mixed,0.5882352941176471,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Invalid,0.896551724137931,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42

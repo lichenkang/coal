@@ -1,0 +1,35 @@
+{
+  "run_name": "validation_v1",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "variants": [
+    "scratch",
+    "pretrained"
+  ],
+  "epochs": 150,
+  "pretrain_epochs": 20,
+  "patience": 20,
+  "batch_cases": 32,
+  "patch_size": 32,
+  "width": 64,
+  "layers": 2,
+  "lr": 0.0007,
+  "device": "cuda",
+  "classes": [
+    "Zigzag",
+    "Mountain",
+    "Mountain-zigzag mixed",
+    "Smooth descending",
+    "Micro-wave",
+    "Waveform",
+    "Smooth sloping",
+    "Zigzag-mountain mixed",
+    "Invalid"
+  ],
+  "torch_version": "2.1.2+cu118"
+}

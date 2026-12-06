@@ -1,0 +1,10 @@
+﻿type_info,en,train,test,missing
+Zigzag,Zigzag,1202,273,0
+Mountain,Mountain,810,173,0
+Mountain-zigzag mixed,Mountain-zigzag mixed,178,37,0
+Smooth descending,Smooth descending,134,24,0
+Micro-wave,Micro-wave,606,126,1
+Waveform,Waveform,498,99,0
+Smooth sloping,Smooth sloping,210,43,0
+Zigzag-mountain mixed,Zigzag-mountain mixed,35,9,0
+Invalid,Invalid,95,16,0

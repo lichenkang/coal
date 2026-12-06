@@ -1,0 +1,6 @@
+seed,parameter_count,approximate_macs_per_curve,approximate_flops_per_curve,flop_counting_note,xgboost_descriptor_count,xgboost_boosting_rounds,xgboost_tree_count,xgboost_total_nodes
+42,204905,49691648,99383296,Two FLOPs per MAC; Conv1d/Linear hooks and analytical GRU matrix products; excludes elementwise operations.,136,227,2043,47879
+43,204905,49691648,99383296,Two FLOPs per MAC; Conv1d/Linear hooks and analytical GRU matrix products; excludes elementwise operations.,136,232,2088,48698
+44,204905,49691648,99383296,Two FLOPs per MAC; Conv1d/Linear hooks and analytical GRU matrix products; excludes elementwise operations.,136,261,2349,53149
+45,204905,49691648,99383296,Two FLOPs per MAC; Conv1d/Linear hooks and analytical GRU matrix products; excludes elementwise operations.,136,194,1746,42384
+46,204905,49691648,99383296,Two FLOPs per MAC; Conv1d/Linear hooks and analytical GRU matrix products; excludes elementwise operations.,136,225,2025,47505

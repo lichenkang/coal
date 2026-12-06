@@ -1,0 +1,21 @@
+model,evaluator,n_test_curves,model_correct_evaluator_wrong,model_wrong_evaluator_correct,continuity_corrected_chi2,p_value,reporting_basis
+CoalCurve-ST,Rizhao,794,201,35,115.36016949152543,6.562709973768691e-27,Original native E4 result
+CoalCurve-ST,Xiaoyi,794,185,33,104.59174311926606,1.5008092464588215e-24,Original native E4 result
+CoalCurve-ST,Wuhai,794,164,33,85.78680203045685,2.004193514076807e-20,Original native E4 result
+CoalCurve-ST,Jining,794,284,30,203.85031847133757,3.0174855575348075e-46,Original native E4 result
+CoalCurve-ST,Gujiao,794,164,35,82.33165829145729,1.1506429406202326e-19,Original native E4 result
+CoalCurve-ST,Linfen One,794,169,34,88.45320197044335,5.2051858558705604e-21,Original native E4 result
+CoalCurve-ST,Jiexiu,794,199,32,119.29004329004329,9.048297033243994e-28,Original native E4 result
+CoalCurve-ST,Lvliang,794,124,46,34.87647058823529,3.513007496479452e-09,Original native E4 result
+CoalCurve-ST,Linfen Two,794,78,38,13.112068965517242,0.00029339948251875153,Original native E4 result
+CoalCurve-ST,Caofeidian,794,216,44,112.46538461538462,2.82555239758836e-26,Original native E4 result
+CoalCurve-ST  ,Rizhao,794,199,39,106.22268907563026,6.589782212798946e-25,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Xiaoyi,794,183,37,95.56818181818181,1.4288453088844204e-22,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Wuhai,794,158,33,80.50261780104712,2.9032004070111207e-19,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Jining,794,284,36,190.653125,2.2896506286960273e-43,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Gujiao,794,159,36,76.32820512820513,2.402281416439772e-18,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Linfen One,794,164,35,82.33165829145729,1.1506429406202326e-19,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Jiexiu,794,194,33,112.77533039647577,2.416640485476599e-26,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Lvliang,794,121,49,29.652941176470588,5.167416528778445e-08,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Linfen Two,794,78,44,8.926229508196721,0.002811040591593118,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+CoalCurve-ST  ,Caofeidian,794,212,46,105.52325581395348,9.379068704715452e-25,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42

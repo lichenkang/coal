@@ -1,0 +1,2 @@
+seed,epoch,train_loss,validation_macro_f1,validation_accuracy
+42,1,1.4697123784285324,0.3530612449863875,0.7457627118644068

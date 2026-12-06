@@ -1,0 +1,64 @@
+condition,true_class,predicted_Zigzag,predicted_Mountain,predicted_Mountain-zigzag mixed,predicted_Smooth descending,predicted_Micro-wave,predicted_Waveform,predicted_Smooth sloping,predicted_Zigzag-mountain mixed,predicted_Invalid
+temperature_0.25C,Zigzag,256,1,8,0,0,8,0,0,0
+temperature_0.25C,Mountain,1,165,6,0,0,0,0,1,0
+temperature_0.25C,Mountain-zigzag mixed,4,6,26,0,0,1,0,0,0
+temperature_0.25C,Smooth descending,0,0,0,22,2,0,0,0,0
+temperature_0.25C,Micro-wave,0,0,0,6,112,2,6,0,0
+temperature_0.25C,Waveform,6,0,1,0,5,87,0,0,0
+temperature_0.25C,Smooth sloping,0,0,0,0,5,0,38,0,0
+temperature_0.25C,Zigzag-mountain mixed,1,5,0,0,0,0,0,3,0
+temperature_0.25C,Invalid,3,0,0,0,0,0,0,0,13
+temperature_0.5C,Zigzag,258,1,7,0,0,7,0,0,0
+temperature_0.5C,Mountain,1,162,8,0,0,0,0,2,0
+temperature_0.5C,Mountain-zigzag mixed,4,6,26,0,0,1,0,0,0
+temperature_0.5C,Smooth descending,0,0,0,21,3,0,0,0,0
+temperature_0.5C,Micro-wave,0,0,0,7,113,0,6,0,0
+temperature_0.5C,Waveform,5,3,1,0,2,88,0,0,0
+temperature_0.5C,Smooth sloping,0,0,0,1,6,0,36,0,0
+temperature_0.5C,Zigzag-mountain mixed,2,4,0,0,0,0,0,3,0
+temperature_0.5C,Invalid,3,0,0,0,0,0,0,0,13
+temperature_1C,Zigzag,255,1,11,0,0,5,0,1,0
+temperature_1C,Mountain,1,161,7,0,0,1,0,2,1
+temperature_1C,Mountain-zigzag mixed,5,5,26,0,0,1,0,0,0
+temperature_1C,Smooth descending,0,0,0,20,4,0,0,0,0
+temperature_1C,Micro-wave,0,0,0,8,113,0,5,0,0
+temperature_1C,Waveform,7,4,1,0,5,82,0,0,0
+temperature_1C,Smooth sloping,0,0,0,1,4,0,38,0,0
+temperature_1C,Zigzag-mountain mixed,2,3,0,0,0,0,0,4,0
+temperature_1C,Invalid,3,0,0,0,0,0,0,0,13
+temperature_2C,Zigzag,256,2,8,0,0,7,0,0,0
+temperature_2C,Mountain,0,161,7,0,0,0,0,5,0
+temperature_2C,Mountain-zigzag mixed,4,6,26,0,0,1,0,0,0
+temperature_2C,Smooth descending,0,0,0,19,5,0,0,0,0
+temperature_2C,Micro-wave,0,0,0,9,111,3,3,0,0
+temperature_2C,Waveform,9,2,1,0,3,84,0,0,0
+temperature_2C,Smooth sloping,0,0,0,1,5,0,37,0,0
+temperature_2C,Zigzag-mountain mixed,1,3,0,0,0,0,0,5,0
+temperature_2C,Invalid,3,0,0,0,1,0,0,0,12
+window_300C,Zigzag,255,1,9,0,0,8,0,0,0
+window_300C,Mountain,2,163,7,0,0,0,0,1,0
+window_300C,Mountain-zigzag mixed,4,6,26,0,0,1,0,0,0
+window_300C,Smooth descending,0,0,0,21,3,0,0,0,0
+window_300C,Micro-wave,0,0,0,8,112,0,5,0,1
+window_300C,Waveform,9,2,0,0,4,84,0,0,0
+window_300C,Smooth sloping,0,0,0,0,4,0,39,0,0
+window_300C,Zigzag-mountain mixed,1,5,0,0,0,0,0,3,0
+window_300C,Invalid,3,0,0,0,0,0,0,0,13
+window_350C,Zigzag,256,1,9,0,0,7,0,0,0
+window_350C,Mountain,2,164,6,0,0,0,0,1,0
+window_350C,Mountain-zigzag mixed,4,7,25,0,0,1,0,0,0
+window_350C,Smooth descending,0,0,0,23,1,0,0,0,0
+window_350C,Micro-wave,0,0,0,6,114,1,4,0,1
+window_350C,Waveform,7,2,0,0,5,85,0,0,0
+window_350C,Smooth sloping,0,0,0,0,4,0,39,0,0
+window_350C,Zigzag-mountain mixed,2,4,0,0,0,0,0,3,0
+window_350C,Invalid,3,0,0,0,1,0,0,0,12
+elapsed_time_10s,Zigzag,256,1,7,0,0,9,0,0,0
+elapsed_time_10s,Mountain,2,164,6,0,0,0,0,1,0
+elapsed_time_10s,Mountain-zigzag mixed,3,7,26,0,0,1,0,0,0
+elapsed_time_10s,Smooth descending,0,0,0,20,4,0,0,0,0
+elapsed_time_10s,Micro-wave,0,0,0,6,114,1,5,0,0
+elapsed_time_10s,Waveform,9,2,0,0,4,84,0,0,0
+elapsed_time_10s,Smooth sloping,0,0,0,0,6,0,37,0,0
+elapsed_time_10s,Zigzag-mountain mixed,1,5,0,0,0,0,0,3,0
+elapsed_time_10s,Invalid,3,0,0,0,0,0,0,0,13

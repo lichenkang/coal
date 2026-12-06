@@ -1,0 +1,2 @@
+model,n_test_curves,tree_weight,sequence_weight,validation_accuracy,validation_macro_f1,test_accuracy,test_macro_f1,test_macro_f1_ci95_low,test_macro_f1_ci95_high
+grouped_oof_xgboost_sequence_blend,414,0.05,0.95,0.880901287553648,0.7717646679409885,0.8888888888888888,0.7502214377115809,0.6411051200188685,0.795929388955229

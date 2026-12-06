@@ -1,0 +1,35 @@
+{
+  "run_name": "validation_v1",
+  "epochs": 150,
+  "patience": 20,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "device": "cuda",
+  "batch_cases": 32,
+  "eval_batch_size": 128,
+  "width": 64,
+  "lr": 0.0007,
+  "aux_weight": 0.2,
+  "no_cross_attention": false,
+  "evaluate_test": false,
+  "class_order": [
+    "Zigzag",
+    "Mountain",
+    "Mountain-zigzag mixed",
+    "Smooth descending",
+    "Micro-wave",
+    "Waveform",
+    "Smooth sloping",
+    "Zigzag-mountain mixed",
+    "Invalid"
+  ],
+  "n_train": 3769,
+  "n_test": 800,
+  "device_used": "cuda",
+  "torch_version": "2.1.2+cu118"
+}

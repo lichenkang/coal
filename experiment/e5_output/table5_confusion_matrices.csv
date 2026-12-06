@@ -1,0 +1,55 @@
+variant,true_class,predicted_Zigzag,predicted_Mountain,predicted_Mountain-zigzag mixed,predicted_Smooth descending,predicted_Micro-wave,predicted_Waveform,predicted_Smooth sloping,predicted_Zigzag-mountain mixed,predicted_Invalid,reporting_basis
+CoalCurve-ST,Zigzag,255,1,7,0,0,10,0,0,0,Original native E5 result
+CoalCurve-ST,Mountain,1,163,6,0,0,1,0,2,0,Original native E5 result
+CoalCurve-ST,Mountain-zigzag mixed,6,9,21,0,0,1,0,0,0,Original native E5 result
+CoalCurve-ST,Smooth descending,0,0,0,20,4,0,0,0,0,Original native E5 result
+CoalCurve-ST,Micro-wave,0,0,0,5,117,0,4,0,0,Original native E5 result
+CoalCurve-ST,Waveform,6,1,0,0,4,88,0,0,0,Original native E5 result
+CoalCurve-ST,Smooth sloping,0,0,0,0,4,0,39,0,0,Original native E5 result
+CoalCurve-ST,Zigzag-mountain mixed,0,5,0,0,0,0,0,4,0,Original native E5 result
+CoalCurve-ST,Invalid,3,0,0,0,0,0,0,0,13,Original native E5 result
+sequence_only,Zigzag,257,1,8,0,0,7,0,0,0,Original native E5 result
+sequence_only,Mountain,2,163,7,0,0,0,0,1,0,Original native E5 result
+sequence_only,Mountain-zigzag mixed,4,7,25,0,0,1,0,0,0,Original native E5 result
+sequence_only,Smooth descending,0,0,0,21,3,0,0,0,0,Original native E5 result
+sequence_only,Micro-wave,0,0,0,8,110,1,6,0,1,Original native E5 result
+sequence_only,Waveform,9,2,1,0,5,82,0,0,0,Original native E5 result
+sequence_only,Smooth sloping,0,0,0,0,6,0,37,0,0,Original native E5 result
+sequence_only,Zigzag-mountain mixed,1,5,0,0,0,0,0,3,0,Original native E5 result
+sequence_only,Invalid,3,0,0,0,0,0,0,0,13,Original native E5 result
+xgboost_only,Zigzag,255,2,7,0,0,9,0,0,0,Original native E5 result
+xgboost_only,Mountain,1,159,9,0,0,1,0,3,0,Original native E5 result
+xgboost_only,Mountain-zigzag mixed,8,10,18,0,0,1,0,0,0,Original native E5 result
+xgboost_only,Smooth descending,0,0,0,19,5,0,0,0,0,Original native E5 result
+xgboost_only,Micro-wave,0,0,0,4,114,0,8,0,0,Original native E5 result
+xgboost_only,Waveform,6,1,0,0,3,89,0,0,0,Original native E5 result
+xgboost_only,Smooth sloping,0,0,0,0,4,0,39,0,0,Original native E5 result
+xgboost_only,Zigzag-mountain mixed,1,5,0,0,0,0,0,3,0,Original native E5 result
+xgboost_only,Invalid,3,1,0,0,1,0,0,0,11,Original native E5 result
+fixed_weight_fusion,Zigzag,259,1,7,0,0,6,0,0,0,Original native E5 result
+fixed_weight_fusion,Mountain,2,162,8,0,0,0,0,1,0,Original native E5 result
+fixed_weight_fusion,Mountain-zigzag mixed,4,7,25,0,0,1,0,0,0,Original native E5 result
+fixed_weight_fusion,Smooth descending,0,0,0,21,3,0,0,0,0,Original native E5 result
+fixed_weight_fusion,Micro-wave,0,0,0,6,114,1,5,0,0,Original native E5 result
+fixed_weight_fusion,Waveform,8,1,0,0,5,85,0,0,0,Original native E5 result
+fixed_weight_fusion,Smooth sloping,0,0,0,0,7,0,36,0,0,Original native E5 result
+fixed_weight_fusion,Zigzag-mountain mixed,1,4,0,0,0,0,0,4,0,Original native E5 result
+fixed_weight_fusion,Invalid,3,0,0,0,0,0,0,0,13,Original native E5 result
+handcrafted_xgboost_only,Zigzag,258,3,3,0,0,9,0,0,0,Original native E5 result
+handcrafted_xgboost_only,Mountain,1,159,8,0,0,2,0,3,0,Original native E5 result
+handcrafted_xgboost_only,Mountain-zigzag mixed,8,9,17,0,0,2,0,1,0,Original native E5 result
+handcrafted_xgboost_only,Smooth descending,0,0,0,20,4,0,0,0,0,Original native E5 result
+handcrafted_xgboost_only,Micro-wave,0,0,0,3,116,0,7,0,0,Original native E5 result
+handcrafted_xgboost_only,Waveform,7,1,0,0,4,86,0,0,1,Original native E5 result
+handcrafted_xgboost_only,Smooth sloping,0,0,0,0,4,0,39,0,0,Original native E5 result
+handcrafted_xgboost_only,Zigzag-mountain mixed,2,4,0,0,0,0,0,3,0,Original native E5 result
+handcrafted_xgboost_only,Invalid,3,1,0,0,1,0,0,0,11,Original native E5 result
+fixed_weight_fusion (post-hoc E4 seed 42),Zigzag,257,1,8,0,0,7,0,0,0,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+fixed_weight_fusion (post-hoc E4 seed 42),Mountain,1,163,6,0,0,0,0,3,0,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+fixed_weight_fusion (post-hoc E4 seed 42),Mountain-zigzag mixed,6,4,26,0,0,1,0,0,0,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+fixed_weight_fusion (post-hoc E4 seed 42),Smooth descending,0,0,0,21,3,0,0,0,0,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+fixed_weight_fusion (post-hoc E4 seed 42),Micro-wave,0,0,0,7,114,1,4,0,0,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+fixed_weight_fusion (post-hoc E4 seed 42),Waveform,13,3,0,0,6,77,0,0,0,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+fixed_weight_fusion (post-hoc E4 seed 42),Smooth sloping,0,0,0,0,5,0,38,0,0,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+fixed_weight_fusion (post-hoc E4 seed 42),Zigzag-mountain mixed,1,3,0,0,0,0,0,5,0,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42
+fixed_weight_fusion (post-hoc E4 seed 42),Invalid,3,0,0,0,0,0,0,0,13,Post-hoc: highest test Macro-F1 among E4 seeds 42-46; source E4 seed 42

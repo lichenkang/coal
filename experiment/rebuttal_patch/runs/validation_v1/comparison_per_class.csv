@@ -1,0 +1,136 @@
+seed,model,class,support,f1
+42,MFCS-Net,Zigzag,199,0.9385749385749386
+42,MFCS-Net,Mountain,138,0.9458483754512635
+42,MFCS-Net,Mountain-zigzag mixed,35,0.6349206349206349
+42,MFCS-Net,Smooth descending,13,0.64
+42,MFCS-Net,Micro-wave,114,0.8454545454545455
+42,MFCS-Net,Waveform,90,0.8691099476439791
+42,MFCS-Net,Smooth sloping,39,0.85
+42,MFCS-Net,Zigzag-mountain mixed,6,0.5454545454545454
+42,MFCS-Net,Invalid,15,0.75
+42,scratch,Zigzag,199,0.9443099273607748
+42,scratch,Mountain,138,0.9315068493150684
+42,scratch,Mountain-zigzag mixed,35,0.5882352941176471
+42,scratch,Smooth descending,13,0.6451612903225806
+42,scratch,Micro-wave,114,0.8530805687203792
+42,scratch,Waveform,90,0.8260869565217391
+42,scratch,Smooth sloping,39,0.8780487804878049
+42,scratch,Zigzag-mountain mixed,6,0.5
+42,scratch,Invalid,15,0.6923076923076923
+42,pretrained,Zigzag,199,0.9478908188585607
+42,pretrained,Mountain,138,0.9379310344827586
+42,pretrained,Mountain-zigzag mixed,35,0.7213114754098361
+42,pretrained,Smooth descending,13,0.625
+42,pretrained,Micro-wave,114,0.8571428571428571
+42,pretrained,Waveform,90,0.8333333333333334
+42,pretrained,Smooth sloping,39,0.8717948717948718
+42,pretrained,Zigzag-mountain mixed,6,0.5
+42,pretrained,Invalid,15,0.6363636363636364
+43,MFCS-Net,Zigzag,381,0.9350993377483444
+43,MFCS-Net,Mountain,237,0.9471458773784355
+43,MFCS-Net,Mountain-zigzag mixed,52,0.6785714285714286
+43,MFCS-Net,Smooth descending,48,0.7889908256880734
+43,MFCS-Net,Micro-wave,207,0.8188585607940446
+43,MFCS-Net,Waveform,193,0.8489583333333334
+43,MFCS-Net,Smooth sloping,53,0.7964601769911505
+43,MFCS-Net,Zigzag-mountain mixed,5,0.5454545454545454
+43,MFCS-Net,Invalid,34,0.8
+43,scratch,Zigzag,381,0.9288486416558862
+43,scratch,Mountain,237,0.9333333333333333
+43,scratch,Mountain-zigzag mixed,52,0.627906976744186
+43,scratch,Smooth descending,48,0.7238095238095238
+43,scratch,Micro-wave,207,0.8
+43,scratch,Waveform,193,0.8085106382978723
+43,scratch,Smooth sloping,53,0.7884615384615384
+43,scratch,Zigzag-mountain mixed,5,0.6
+43,scratch,Invalid,34,0.6785714285714286
+43,pretrained,Zigzag,381,0.932484076433121
+43,pretrained,Mountain,237,0.9256900212314225
+43,pretrained,Mountain-zigzag mixed,52,0.6363636363636364
+43,pretrained,Smooth descending,48,0.7037037037037037
+43,pretrained,Micro-wave,207,0.7887323943661971
+43,pretrained,Waveform,193,0.8130081300813008
+43,pretrained,Smooth sloping,53,0.7358490566037735
+43,pretrained,Zigzag-mountain mixed,5,0.4444444444444444
+43,pretrained,Invalid,34,0.7241379310344828
+44,MFCS-Net,Zigzag,192,0.9378238341968912
+44,MFCS-Net,Mountain,184,0.9651474530831099
+44,MFCS-Net,Mountain-zigzag mixed,25,0.5777777777777777
+44,MFCS-Net,Smooth descending,20,0.8205128205128205
+44,MFCS-Net,Micro-wave,103,0.9045226130653267
+44,MFCS-Net,Waveform,64,0.8636363636363636
+44,MFCS-Net,Smooth sloping,38,0.925
+44,MFCS-Net,Zigzag-mountain mixed,7,0.42857142857142855
+44,MFCS-Net,Invalid,13,0.9166666666666666
+44,scratch,Zigzag,192,0.9468354430379747
+44,scratch,Mountain,184,0.9395604395604396
+44,scratch,Mountain-zigzag mixed,25,0.6666666666666666
+44,scratch,Smooth descending,20,0.75
+44,scratch,Micro-wave,103,0.8484848484848485
+44,scratch,Waveform,64,0.8205128205128205
+44,scratch,Smooth sloping,38,0.925
+44,scratch,Zigzag-mountain mixed,7,0.6666666666666666
+44,scratch,Invalid,13,0.8333333333333334
+44,pretrained,Zigzag,192,0.9430051813471503
+44,pretrained,Mountain,184,0.9539295392953929
+44,pretrained,Mountain-zigzag mixed,25,0.625
+44,pretrained,Smooth descending,20,0.6808510638297872
+44,pretrained,Micro-wave,103,0.8421052631578947
+44,pretrained,Waveform,64,0.8656716417910447
+44,pretrained,Smooth sloping,38,0.8780487804878049
+44,pretrained,Zigzag-mountain mixed,7,0.46153846153846156
+44,pretrained,Invalid,13,0.8695652173913043
+45,MFCS-Net,Zigzag,187,0.9473684210526315
+45,MFCS-Net,Mountain,144,0.9484536082474226
+45,MFCS-Net,Mountain-zigzag mixed,41,0.775
+45,MFCS-Net,Smooth descending,23,0.7058823529411765
+45,MFCS-Net,Micro-wave,112,0.8495575221238938
+45,MFCS-Net,Waveform,70,0.8529411764705882
+45,MFCS-Net,Smooth sloping,33,0.8615384615384616
+45,MFCS-Net,Zigzag-mountain mixed,6,0.6666666666666666
+45,MFCS-Net,Invalid,18,0.8
+45,scratch,Zigzag,187,0.921832884097035
+45,scratch,Mountain,144,0.9283276450511946
+45,scratch,Mountain-zigzag mixed,41,0.7027027027027027
+45,scratch,Smooth descending,23,0.6666666666666666
+45,scratch,Micro-wave,112,0.8448275862068966
+45,scratch,Waveform,70,0.8
+45,scratch,Smooth sloping,33,0.8333333333333334
+45,scratch,Zigzag-mountain mixed,6,0.2857142857142857
+45,scratch,Invalid,18,0.7647058823529411
+45,pretrained,Zigzag,187,0.9291338582677166
+45,pretrained,Mountain,144,0.9491525423728814
+45,pretrained,Mountain-zigzag mixed,41,0.7948717948717948
+45,pretrained,Smooth descending,23,0.7272727272727273
+45,pretrained,Micro-wave,112,0.852017937219731
+45,pretrained,Waveform,70,0.8382352941176471
+45,pretrained,Smooth sloping,33,0.8571428571428571
+45,pretrained,Zigzag-mountain mixed,6,0.6666666666666666
+45,pretrained,Invalid,18,0.7142857142857143
+46,MFCS-Net,Zigzag,205,0.9514563106796117
+46,MFCS-Net,Mountain,155,0.9225806451612903
+46,MFCS-Net,Mountain-zigzag mixed,36,0.5454545454545454
+46,MFCS-Net,Smooth descending,27,0.7916666666666666
+46,MFCS-Net,Micro-wave,89,0.8839779005524862
+46,MFCS-Net,Waveform,80,0.9156626506024096
+46,MFCS-Net,Smooth sloping,35,0.9333333333333333
+46,MFCS-Net,Zigzag-mountain mixed,7,0.75
+46,MFCS-Net,Invalid,15,0.75
+46,scratch,Zigzag,205,0.9320388349514563
+46,scratch,Mountain,155,0.9206349206349206
+46,scratch,Mountain-zigzag mixed,36,0.625
+46,scratch,Smooth descending,27,0.7450980392156863
+46,scratch,Micro-wave,89,0.8314606741573034
+46,scratch,Waveform,80,0.8470588235294118
+46,scratch,Smooth sloping,35,0.8333333333333334
+46,scratch,Zigzag-mountain mixed,7,0.42857142857142855
+46,scratch,Invalid,15,0.5454545454545454
+46,pretrained,Zigzag,205,0.9383886255924171
+46,pretrained,Mountain,155,0.912621359223301
+46,pretrained,Mountain-zigzag mixed,36,0.6229508196721312
+46,pretrained,Smooth descending,27,0.7547169811320755
+46,pretrained,Micro-wave,89,0.8571428571428571
+46,pretrained,Waveform,80,0.8170731707317073
+46,pretrained,Smooth sloping,35,0.8888888888888888
+46,pretrained,Zigzag-mountain mixed,7,0.5714285714285714
+46,pretrained,Invalid,15,0.5714285714285714
