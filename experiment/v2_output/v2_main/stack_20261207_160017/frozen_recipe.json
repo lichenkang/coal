@@ -1,0 +1,47 @@
+{
+  "models": [
+    "sequence",
+    "xgb_hand",
+    "xgb_136",
+    "resnet1d"
+  ],
+  "primary": "blend+bias",
+  "params": {
+    "w": [
+      0.35,
+      0.3,
+      0.05,
+      0.3
+    ],
+    "b": [
+      -0.4,
+      0.0,
+      -0.3,
+      0.0,
+      0.2,
+      0.0,
+      -0.6,
+      0.0,
+      0.0
+    ]
+  },
+  "run_config": {
+    "data_sha256": "a90cb0c88a292fb6fd163870fd11f5e20f0d7c745f8ffce484ca9f4a1b2154c1",
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folds": 5,
+    "epochs": 150,
+    "outer_fold_seed": 2027,
+    "placeholder_groups": [
+      "\u6837\u54c1A\u7f16\u53f7",
+      "1",
+      ""
+    ],
+    "script_sha256": "edd67549ff410864b7866130e9447e574d7ff8b664c0dc22b66541c4a596d9f1"
+  }
+}

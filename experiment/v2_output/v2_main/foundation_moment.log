@@ -1,0 +1,64 @@
+[folds] outer sizes [767, 760, 743, 750, 749]; smallest per-class count 4
+[folds] inner(outer=0) sizes [761, 746, 747, 748]; smallest per-class count 3
+[folds] inner(outer=1) sizes [750, 747, 760, 752]; smallest per-class count 4
+[folds] inner(outer=2) sizes [758, 756, 758, 754]; smallest per-class count 6
+[folds] inner(outer=3) sizes [743, 755, 766, 755]; smallest per-class count 5
+[folds] inner(outer=4) sizes [748, 754, 766, 752]; smallest per-class count 5
+[base] WARNING: run_v2.py changed since this run was started
+Loading weights from local directory
+/root/.copilot/session-state/cb946189-ec59-47fe-b15c-f0697430e374/files/foundation-venv/lib/python3.10/site-packages/momentfm/models/moment.py:174: UserWarning: Only reconstruction head is pre-trained. Classification and forecasting heads must be fine-tuned.
+  warnings.warn("Only reconstruction head is pre-trained. Classification and forecasting heads must be fine-tuned.")
+[base] moment seed 42 outer 0: macro-F1 0.7239 (30s)
+[base] moment seed 42 outer 1: macro-F1 0.7373 (22s)
+[base] moment seed 42 outer 2: macro-F1 0.6762 (22s)
+[base] moment seed 42 outer 3: macro-F1 0.7597 (24s)
+[base] moment seed 42 outer 4: macro-F1 0.7201 (23s)
+[base] moment seed 43 outer 0: macro-F1 0.7239 (22s)
+[base] moment seed 43 outer 1: macro-F1 0.7373 (22s)
+[base] moment seed 43 outer 2: macro-F1 0.6762 (22s)
+[base] moment seed 43 outer 3: macro-F1 0.7597 (24s)
+[base] moment seed 43 outer 4: macro-F1 0.7201 (24s)
+[base] moment seed 44 outer 0: macro-F1 0.7239 (22s)
+[base] moment seed 44 outer 1: macro-F1 0.7373 (22s)
+[base] moment seed 44 outer 2: macro-F1 0.6762 (22s)
+[base] moment seed 44 outer 3: macro-F1 0.7597 (25s)
+[base] moment seed 44 outer 4: macro-F1 0.7201 (23s)
+[base] moment seed 45 outer 0: macro-F1 0.7239 (23s)
+[base] moment seed 45 outer 1: macro-F1 0.7373 (22s)
+[base] moment seed 45 outer 2: macro-F1 0.6762 (22s)
+[base] moment seed 45 outer 3: macro-F1 0.7597 (24s)
+[base] moment seed 45 outer 4: macro-F1 0.7201 (23s)
+[base] moment seed 46 outer 0: macro-F1 0.7239 (22s)
+[base] moment seed 46 outer 1: macro-F1 0.7373 (23s)
+[base] moment seed 46 outer 2: macro-F1 0.6762 (22s)
+[base] moment seed 46 outer 3: macro-F1 0.7597 (24s)
+[base] moment seed 46 outer 4: macro-F1 0.7201 (23s)
+[base] moment outer OOF macro-F1 (seed-mean prob): 0.7221
+[stack] Nested OOF (training split only). Exploratory rows are not eligible for confirmatory claims.
+  primary (pre-specified)  v2:blend+bias            macro-F1 0.8320 acc 0.9005  delta +0.0088 [-0.0077, +0.0259], group-permutation p=0.2867
+  reference                single:xgb_hand          macro-F1 0.8233 acc 0.8939
+  exploratory              single:moment            macro-F1 0.7221 acc 0.8379
+  exploratory              single:chronos           macro-F1 0.6871 acc 0.8267
+/root/miniconda3/lib/python3.10/site-packages/sklearn/metrics/_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/root/miniconda3/lib/python3.10/site-packages/sklearn/metrics/_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/root/miniconda3/lib/python3.10/site-packages/sklearn/metrics/_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/root/miniconda3/lib/python3.10/site-packages/sklearn/metrics/_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[stack] TEST primary: v2:blend+bias                               macro-F1 0.8294  acc 0.9000
+[stack] TEST exploratory: single:moment                           macro-F1 0.7157  acc 0.8438
+[stack] TEST exploratory: single:chronos                          macro-F1 0.7152  acc 0.8350
+[stack] TEST xgb_hand (this run, fold-model average)              macro-F1 0.7879  acc 0.8912
+[stack] TEST E2 published XGBoost (full-train, five-seed vote)    macro-F1 0.8140  acc 0.8938
+[stack] TEST v2:blend+bias delta vs xgb_hand (this run, fold-model average): +0.0415 [+0.0041, +0.0846], group-permutation p=0.0494
+[stack] TEST v2:blend+bias delta vs E2 published XGBoost (full-train, five-seed vote): +0.0154 [-0.0198, +0.0539], group-permutation p=0.4113
+[stack] TEST exploratory: single:moment delta vs xgb_hand (this run, fold-model average): -0.0722 [-0.1432, -0.0008], group-permutation p=0.0366
+[stack] TEST exploratory: single:moment delta vs E2 published XGBoost (full-train, five-seed vote): -0.0983 [-0.1588, -0.0399], group-permutation p=0.0012
+[stack] TEST exploratory: single:chronos delta vs xgb_hand (this run, fold-model average): -0.0727 [-0.1224, -0.0240], group-permutation p=0.0020
+[stack] TEST exploratory: single:chronos delta vs E2 published XGBoost (full-train, five-seed vote): -0.0988 [-0.1486, -0.0504], group-permutation p=0.0002
+[stack] TEST exploratory: single:moment delta vs primary: v2:blend+bias: -0.1136 [-0.1726, -0.0570], group-permutation p=0.0004
+[stack] TEST exploratory: single:chronos delta vs primary: v2:blend+bias: -0.1142 [-0.1708, -0.0636], group-permutation p=0.0002
+[stack] NOTE: the test split has now been evaluated 3 times in this run (see test_evaluations.log); report every evaluation.
+[stack] Outputs: /root/coal/experiment/v2_output/v2_main/stack_20261208_091458

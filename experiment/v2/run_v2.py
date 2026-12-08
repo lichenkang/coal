@@ -30,6 +30,33 @@ Outputs go to experiment/v2_output/<run-name>/. The run configuration and a
 data fingerprint are stored and checked on every resume. Each test evaluation
 is written to a new time-stamped folder and appended to test_evaluations.log;
 nothing is overwritten.
+
+Exploratory MoE comparison, reusing the four original v2 base predictions:
+
+    python -u experiment/v2/run_v2.py base --run-name v2_main --models moe_linear
+    python -u experiment/v2/run_v2.py stack --run-name v2_main \
+        --models sequence xgb_hand xgb_136 resnet1d moe_linear \
+        --primary v2:blend+bias \
+        --compare-recipes single:moe_linear moe:xgb_gate
+
+The linear-descriptor MoE is trained end-to-end. The XGBoost gate is a
+separately trained linear gate on the two experts' cross-fitted probabilities,
+not an end-to-end model. Test-set comparisons are exploratory, including
+because this test set has already been used for exploration.
+
+Frozen MOMENT-1-base and Chronos-t5-small linear probes:
+
+    MOMENT_MODEL_PATH=/path/to/moment CHRONOS_MODEL_PATH=/path/to/chronos \
+        python -u experiment/v2/run_v2.py base --run-name v2_main --models moment chronos
+    python -u experiment/v2/run_v2.py stack --run-name v2_main \
+        --models sequence xgb_hand xgb_136 resnet1d moment chronos \
+        --primary v2:blend+bias --compare-recipes single:moment single:chronos \
+        --recipes-only
+
+See foundation.py for the fixed checkpoint revisions and SHA-256 values.
+The encoders see one displacement curve, resampled from the full time grid to
+512 points with the observation mask; the classifier scaler and linear probe
+are fitted only on each training fold. Test comparisons remain exploratory.
 """
 import argparse
 import csv
@@ -54,7 +81,9 @@ from common import CLASS_ORDER, CLASS_TO_IDX, N_CLASSES, SEEDS, mcnemar, t1_metr
 
 OUT_ROOT = os.path.join(EXP_DIR, "v2_output")
 E2_PREDICTIONS = os.path.join(EXP_DIR, "e2_output", "table2_test_predictions.csv")
-BASE_MODELS = ("sequence", "xgb_hand", "xgb_136", "resnet1d", "patchtst")
+BASE_MODELS = ("sequence", "xgb_hand", "xgb_136", "resnet1d", "patchtst", "moe_linear",
+               "moment", "chronos")
+V2_MODELS = ("sequence", "xgb_hand", "xgb_136", "resnet1d")
 REFERENCE_MODEL = "xgb_hand"   # same features and hyper-parameters as the E2 XGBoost
 OUTER_FOLD_SEED = 2027
 EPS = 1e-6
@@ -294,6 +323,13 @@ def fit_base(name, data, fit_idx, predict_idx, seed, epochs, device):
     if name == "xgb_136":
         return fit_xgb(_features(data, "136"), data["y"], fit_idx, predict_idx, seed,
                        xgb_device)
+    if name == "moe_linear":
+        from moe import fit_linear_moe
+        return fit_linear_moe(data, _features(data, "136"), fit_idx, predict_idx,
+                              seed, epochs, device)
+    if name in ("moment", "chronos"):
+        from foundation import fit_foundation
+        return fit_foundation(name, data, fit_idx, predict_idx, seed, device)
     if name in ("resnet1d", "patchtst"):
         return fit_deep_baseline(name, data, fit_idx, predict_idx, seed, epochs, device)
     raise ValueError("Unknown base model: %s" % name)
@@ -329,11 +365,28 @@ def stage_base(args):
     S, K, n_tr = len(args.seeds), args.n_folds, len(train_idx)
     for name in args.models:
         path = os.path.join(run_dir, "base_%s.npz" % name)
+        foundation_meta = None
+        if name in ("moment", "chronos"):
+            from foundation import CHECKPOINTS, checkpoint
+            from importlib.metadata import version
+            checkpoint(name)
+            foundation_meta = {
+                "model": name, "repo": CHECKPOINTS[name][1],
+                "revision": CHECKPOINTS[name][2], "weights_sha256": CHECKPOINTS[name][3],
+                "implementation_sha256": file_sha(os.path.join(HERE, "foundation.py")),
+                "momentfm": version("momentfm"), "chronos-forecasting": version("chronos-forecasting"),
+                "transformers": version("transformers"),
+            }
         if os.path.exists(path):
-            stored = json.loads(str(np.load(path)["config"]))
+            saved_base = np.load(path)
+            stored = json.loads(str(saved_base["config"]))
             if {k: v for k, v in stored.items() if k != "script_sha256"} != \
                     {k: v for k, v in config.items() if k != "script_sha256"}:
                 raise RuntimeError("%s was produced with a different config" % path)
+            if foundation_meta is not None and (
+                    "foundation_meta" not in saved_base
+                    or json.loads(str(saved_base["foundation_meta"])) != foundation_meta):
+                raise RuntimeError("%s was produced with different foundation model settings" % path)
             print("[base] %s exists with matching config, skipped" % name, flush=True)
             continue
         oof = np.zeros((S, n_tr, N_CLASSES), dtype=np.float32)
@@ -358,8 +411,11 @@ def stage_base(args):
                     name, seed, k, macro_f1(y[train_idx[val_pos]],
                                             prob[:len(val_pos)].argmax(1)),
                     time.time() - t0), flush=True)
-        np.savez(path, oof=oof, inner_oof=inner_oof, test=test,
-                 config=json.dumps(config))
+        arrays = {"oof": oof, "inner_oof": inner_oof, "test": test,
+                  "config": json.dumps(config)}
+        if foundation_meta is not None:
+            arrays["foundation_meta"] = json.dumps(foundation_meta)
+        np.savez(path, **arrays)
         print("[base] %s outer OOF macro-F1 (seed-mean prob): %.4f" % (
             name, macro_f1(y[train_idx], oof.mean(0).argmax(1))), flush=True)
 
@@ -435,6 +491,18 @@ def make_recipes(models):
                 lambda P, y, C=C: {"lr": fit_lr(P, y, C)},
                 lambda P, p: p["lr"].predict(
                     np.concatenate([np.log(Q + EPS) for Q in P], axis=1)))
+    if all(m in models for m in V2_MODELS):
+        indices = [models.index(m) for m in V2_MODELS]
+        recipes["v2:blend+bias"] = (
+            lambda P, y: fit_blend_bias([P[i] for i in indices], y),
+            lambda P, p: (np.log(_blend([P[i] for i in indices], p["w"]) + EPS)
+                          + p["b"]).argmax(1))
+    if "sequence" in models and "xgb_136" in models:
+        from moe import apply_xgb_gate, fit_xgb_gate
+        seq_i, tree_i = models.index("sequence"), models.index("xgb_136")
+        recipes["moe:xgb_gate"] = (
+            lambda P, y: {"w": fit_xgb_gate(P[seq_i], P[tree_i], y)},
+            lambda P, p: apply_xgb_gate(P[seq_i], P[tree_i], p["w"]).argmax(1))
     return recipes
 
 
@@ -452,7 +520,7 @@ def _params_to_json(params):
     out = {}
     for key, value in params.items():
         out[key] = ("LogisticRegression(C=%g)" % value.C if key == "lr"
-                    else np.round(np.asarray(value), 4).tolist())
+                    else np.asarray(value).tolist())
     return out
 
 
@@ -487,6 +555,12 @@ def stage_stack(args):
     if args.primary not in recipes:
         raise RuntimeError("--primary %r is not a recipe for models %s; choose from %s"
                            % (args.primary, models, sorted(recipes)))
+    extra_recipes = args.compare_recipes or []
+    if len(set(extra_recipes)) != len(extra_recipes) or args.primary in extra_recipes:
+        raise ValueError("Comparison recipes must be unique and differ from --primary")
+    missing = [name for name in extra_recipes if name not in recipes]
+    if missing:
+        raise ValueError("Unknown comparison recipes: %s" % missing)
     oof, inner, test = [], [], []
     for m in models:
         base = np.load(os.path.join(run_dir, "base_%s.npz" % m))
@@ -504,8 +578,10 @@ def stage_stack(args):
 
     # ---- fully nested OOF evaluation (training split only) ----------------
     reference = "single:" + REFERENCE_MODEL
+    evaluated = (set([args.primary, reference] + extra_recipes)
+                 if getattr(args, "recipes_only", False) else set(recipes))
     nested = {name: nested_predictions(fit, apply, inner, oof, y_tr, outer)
-              for name, (fit, apply) in recipes.items()}
+              for name, (fit, apply) in recipes.items() if name in evaluated}
     rows = []
     for name, pred in nested.items():
         row = {"recipe": name,
@@ -543,6 +619,13 @@ def stage_stack(args):
     fit, apply = recipes[args.primary]
     params = fit(oof, y_tr)
     pred_primary = apply(test, params)
+    candidate_preds = {"primary: " + args.primary: pred_primary}
+    frozen_params = {args.primary: _params_to_json(params)}
+    for name in extra_recipes:
+        fit_extra, apply_extra = recipes[name]
+        extra_params = fit_extra(oof, y_tr)
+        candidate_preds["exploratory: " + name] = apply_extra(test, extra_params)
+        frozen_params[name] = _params_to_json(extra_params)
     pred_reference = recipes[reference][1](test, recipes[reference][0](oof, y_tr))
     references = {"xgb_hand (this run, fold-model average)": pred_reference}
     published = _e2_published_xgboost(ids[test_idx])
@@ -550,7 +633,7 @@ def stage_stack(args):
         references["E2 published XGBoost (full-train, five-seed vote)"] = published
 
     test_rows = []
-    for label, pred in [("primary: " + args.primary, pred_primary)] + list(references.items()):
+    for label, pred in list(candidate_preds.items()) + list(references.items()):
         metrics = t1_metrics(y_te, pred)
         test_rows.append({
             "prediction": label,
@@ -562,31 +645,44 @@ def stage_stack(args):
             **{"f1_" + c: f for c, f in zip(CLASS_ORDER,
                                              metrics["with_invalid"]["per_class_f1"])},
         })
-    comparison_rows = [{"primary": args.primary, "versus": label,
-                        **compare(y_te, pred_primary, pred, g_te)}
-                       for label, pred in references.items()]
+    comparison_rows = [{"primary": args.primary if label.startswith("primary: ") else label,
+                        "versus": ref_label,
+                        **compare(y_te, pred, ref, g_te)}
+                       for label, pred in candidate_preds.items()
+                       for ref_label, ref in references.items()]
+    comparison_rows += [
+        {"primary": label, "versus": "primary: " + args.primary,
+         **compare(y_te, pred, pred_primary, g_te)}
+        for label, pred in candidate_preds.items() if not label.startswith("primary: ")]
     _write_csv(os.path.join(out_dir, "test_metrics.csv"), test_rows)
     _write_csv(os.path.join(out_dir, "test_comparisons.csv"), comparison_rows)
     with open(os.path.join(out_dir, "frozen_recipe.json"), "w") as fh:
         json.dump({"models": models, "primary": args.primary,
-                   "params": _params_to_json(params), "run_config": config}, fh, indent=2)
+                   "params": frozen_params[args.primary],
+                   "comparison_params": {name: frozen_params[name] for name in extra_recipes},
+                   "run_config": config}, fh, indent=2)
     with open(os.path.join(out_dir, "test_predictions.csv"), "w", newline="") as fh:
         writer = csv.writer(fh)
-        writer.writerow(["row_id", "true_label", "primary"] + list(references))
+        writer.writerow(["row_id", "true_label", "primary"]
+                        + ["exploratory: " + name for name in extra_recipes]
+                        + list(references))
         for j, row in enumerate(test_idx):
-            writer.writerow([ids[row], CLASS_ORDER[y_te[j]], CLASS_ORDER[pred_primary[j]]]
+            writer.writerow([ids[row], CLASS_ORDER[y_te[j]]]
+                            + [CLASS_ORDER[p[j]] for p in candidate_preds.values()]
                             + [CLASS_ORDER[p[j]] for p in references.values()])
     with open(os.path.join(run_dir, "test_evaluations.log"), "a") as fh:
-        fh.write("%s\tprimary=%s\tmodels=%s\ttest_macro_f1=%.4f\n" % (
-            stamp, args.primary, ",".join(models), test_rows[0]["test_macro_f1"]))
+        fh.write("%s\tprimary=%s\tcomparisons=%s\tmodels=%s\ttest_macro_f1=%.4f\n" % (
+            stamp, args.primary, ",".join(extra_recipes), ",".join(models),
+            test_rows[0]["test_macro_f1"]))
     for r in test_rows:
         print("[stack] TEST %-52s macro-F1 %.4f  acc %.4f" % (
             r["prediction"], r["test_macro_f1"], r["test_accuracy"]))
     for r in comparison_rows:
-        print("[stack] TEST delta vs %s: %+.4f [%+.4f, %+.4f], group-permutation p=%.4f" % (
-            r["versus"], r["delta_macro_f1"], r["delta_ci95_low_group_bootstrap"],
+        print("[stack] TEST %s delta vs %s: %+.4f [%+.4f, %+.4f], group-permutation p=%.4f" % (
+            r["primary"], r["versus"], r["delta_macro_f1"], r["delta_ci95_low_group_bootstrap"],
             r["delta_ci95_high_group_bootstrap"], r["p_macro_f1_group_permutation"]))
-    n_evals = sum(1 for _ in open(os.path.join(run_dir, "test_evaluations.log")))
+    with open(os.path.join(run_dir, "test_evaluations.log")) as fh:
+        n_evals = sum(1 for _ in fh)
     if n_evals > 1:
         print("[stack] NOTE: the test split has now been evaluated %d times in this run "
               "(see test_evaluations.log); report every evaluation." % n_evals)
@@ -617,6 +713,10 @@ def main():
                         help="Pre-specified confirmatory recipe (stack stage).")
     parser.add_argument("--skip-test", action="store_true",
                         help="Stack stage: nested OOF only, do not touch the test split.")
+    parser.add_argument("--compare-recipes", nargs="+",
+                        help="Also evaluate these recipes on the test set (exploratory).")
+    parser.add_argument("--recipes-only", action="store_true",
+                        help="Evaluate only primary, reference and comparison recipes.")
     args = parser.parse_args()
     if args.stage == "base":
         if not args.models:

@@ -1,0 +1,33 @@
+[folds] outer sizes [767, 760, 743, 750, 749]; smallest per-class count 4
+[folds] inner(outer=0) sizes [761, 746, 747, 748]; smallest per-class count 3
+[folds] inner(outer=1) sizes [750, 747, 760, 752]; smallest per-class count 4
+[folds] inner(outer=2) sizes [758, 756, 758, 754]; smallest per-class count 6
+[folds] inner(outer=3) sizes [743, 755, 766, 755]; smallest per-class count 5
+[folds] inner(outer=4) sizes [748, 754, 766, 752]; smallest per-class count 5
+[base] WARNING: run_v2.py changed since this run was started
+[base] chronos seed 42 outer 0: macro-F1 0.7371 (19s)
+[base] chronos seed 42 outer 1: macro-F1 0.6821 (10s)
+[base] chronos seed 42 outer 2: macro-F1 0.6367 (10s)
+[base] chronos seed 42 outer 3: macro-F1 0.6968 (9s)
+[base] chronos seed 42 outer 4: macro-F1 0.6562 (10s)
+[base] chronos seed 43 outer 0: macro-F1 0.7371 (9s)
+[base] chronos seed 43 outer 1: macro-F1 0.6821 (10s)
+[base] chronos seed 43 outer 2: macro-F1 0.6367 (10s)
+[base] chronos seed 43 outer 3: macro-F1 0.6968 (9s)
+[base] chronos seed 43 outer 4: macro-F1 0.6562 (10s)
+[base] chronos seed 44 outer 0: macro-F1 0.7371 (9s)
+[base] chronos seed 44 outer 1: macro-F1 0.6821 (10s)
+[base] chronos seed 44 outer 2: macro-F1 0.6367 (10s)
+[base] chronos seed 44 outer 3: macro-F1 0.6968 (9s)
+[base] chronos seed 44 outer 4: macro-F1 0.6562 (10s)
+[base] chronos seed 45 outer 0: macro-F1 0.7371 (9s)
+[base] chronos seed 45 outer 1: macro-F1 0.6821 (10s)
+[base] chronos seed 45 outer 2: macro-F1 0.6367 (10s)
+[base] chronos seed 45 outer 3: macro-F1 0.6968 (9s)
+[base] chronos seed 45 outer 4: macro-F1 0.6562 (9s)
+[base] chronos seed 46 outer 0: macro-F1 0.7371 (9s)
+[base] chronos seed 46 outer 1: macro-F1 0.6821 (10s)
+[base] chronos seed 46 outer 2: macro-F1 0.6367 (10s)
+[base] chronos seed 46 outer 3: macro-F1 0.6968 (9s)
+[base] chronos seed 46 outer 4: macro-F1 0.6562 (10s)
+[base] chronos outer OOF macro-F1 (seed-mean prob): 0.6871

@@ -1,0 +1,3 @@
+20261207_160017	primary=blend+bias	models=sequence,xgb_hand,xgb_136,resnet1d	test_macro_f1=0.8294
+20261207_225236	primary=v2:blend+bias	comparisons=single:moe_linear,moe:xgb_gate	models=sequence,xgb_hand,xgb_136,resnet1d,moe_linear	test_macro_f1=0.8294
+20261208_091458	primary=v2:blend+bias	comparisons=single:moment,single:chronos	models=sequence,xgb_hand,xgb_136,resnet1d,moment,chronos	test_macro_f1=0.8294
