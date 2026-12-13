@@ -1,1 +1,0 @@
-cases: 2287, unpaired cases (single furnace): 5
